@@ -1202,7 +1202,7 @@
 
               ṣaṣṭhe sañjñāpraṇāśaś ca bhṛśaṃ cāpy atisāryate ||
               <caesura/>
-              skandhapṛṣṭhakaṭībhaṅgāḥ sannirodhaś ca
+              skandhapṛṣṭhakaṭībhaṅgāḥ<anchor xml:id="SS.5.2.39-n1"/> sannirodhaś ca
               saptame || </l>
             <trailer xml:lang="en">[cf. 1938 ed. 5.2.39]</trailer>
           </lg>
@@ -1648,7 +1648,7 @@
 
           <lg xml:id="SS.5.3.24"><l>
 
-              evam eva viṣaṃ yad yad dravyam prāpyāvatiṣṭhate |
+              evam eva viṣaṃ yad yad<anchor xml:id="SS.5.3.24-n1"/> dravyam prāpyāvatiṣṭhate |
               <caesura/>
               svabhāvād eva tat tasya rasaṃ samanuvartate |</l>
             <trailer xml:lang="en">[cf. 1938 ed. 5.3.24]</trailer>
@@ -3359,7 +3359,7 @@
 
           <lg xml:id="SS.5.7.49ab"><l>
 
-              jalatrāsaṃ tu taṃ vidyād ṛṣṭaṃ tad api kīrttitam |</l>
+              jalatrāsaṃ tu taṃ vidyād daṣṭaṃ<anchor xml:id="SS.5.7.49ab-n1"/> tad api kīrttitam |</l>
             <trailer xml:lang="en">[cf. 1938 ed. 5.7.49ab]</trailer>
           </lg>
 
@@ -5051,6 +5051,15 @@
       copied from K or a very close intermediate witness that
       copied the error of K.</note>
   </standOff>
+  <standOff corresp="#SS.5.2.39" type="notes2" subtype="Emendation">
+    <note xml:lang="en" target="#SS.5.2.39-n1">We emend <foreign>skanda-</foreign> to
+      <foreign>skandha-</foreign>, "shoulder", and <foreign>-kaṭībhāgāḥ</foreign> to
+      <foreign>-kaṭībhaṅgāḥ</foreign>, against K and H. With <foreign>-bhāgāḥ</foreign>,
+      "parts", the line names no symptom. The vulgate has the singular
+      <foreign>skandhapṛṣṭhakaṭībhaṅgaḥ</foreign>, as do <emph>Aṣṭāṅgahṛdayasaṃhitā</emph>
+      Utt.35.16 and <emph>Aṣṭāṅgasaṅgraha</emph> Utt.40.50, on the same seventh stage. We
+      keep the plural of the Nepalese witnesses.</note>
+  </standOff>
   <standOff corresp="#SS.5.2.40" type="notes1" subtype="Note">
     <note xml:lang="en" target="#SS.5.2.40-n1"> The reading of
       the K witness is grammatically clearer than the vulgate.
@@ -5086,6 +5095,15 @@
         piṣṭvā surayā 'numārgam/ siñcet tathā mṛtsahitābhir
         adbhir mārgo 'sti nānyo yadi tena gacchet</foreign> SS
       5.3.12 (Ācārya 1938: 568).</note>
+  </standOff>
+  <standOff corresp="#SS.5.3.24" type="notes2" subtype="Emendation">
+    <note xml:lang="en" target="#SS.5.3.24-n1">We adopt <foreign>yad yad dravyam</foreign>
+      from the vulgate. H has <foreign>sadyo dravyam</foreign>; K has <foreign>sadya
+      dravyam</foreign>, with signs of overwriting. The relative gives
+      <foreign>tasya</foreign> its antecedent, and it answers the repeated <foreign>teṣu
+      teṣu</foreign> and <foreign>tan tan</foreign> of the preceding verse. Ḍalhaṇa's
+      explanation also has <foreign>yad yad dravyam</foreign>. The reading of H, "poison, on
+      reaching a substance, at once settles there", is possible.</note>
   </standOff>
   <standOff corresp="#SS.5.3.32cd" type="notes1" subtype="Notes">
     <note xml:lang="en" target="#SS.5.3.32cd-n1">Vulgate verse
@@ -5392,6 +5410,16 @@
       <foreign>cāṅge syuḥ</foreign> is almost certainly
       erroneous but emendations such as <foreign>cāṅgeṣu,
         cāṅgasya</foreign> do not help materially.</note>
+  </standOff>
+  <standOff corresp="#SS.5.7.49ab" type="notes1" subtype="Notes">
+    <note xml:lang="en" target="#SS.5.7.49ab-n1">We keep <foreign>daṣṭaṃ</foreign>,
+      "bitten", with K and H. The vulgate has <foreign>riṣṭaṃ</foreign>, "a sign of
+      impending death". <emph>Aṣṭāṅgahṛdayasaṃhitā</emph> Utt.38.15--16 describes the same
+      patient, who is not bitten but fears water, and says <foreign>jalasantrāsanāmānaṃ
+      daṣṭaṃ tam api varjayet</foreign>: he too is to be refused, as one who is bitten. Its
+      preceding line, <foreign>adaṣṭo 'pi śabdasaṃsparśadarśanaiḥ</foreign>, is also close
+      to the Nepalese 5.7.48cd and not to the vulgate. Ḍalhaṇa on 5.7.48 reports that
+      Gayadāsa read <foreign>yadi trasyaty adaṣṭo 'pi</foreign> there.</note>
   </standOff>
   <standOff corresp="#SS.5.7.51" type="notes1" subtype="Notes">
     <note xml:lang="en" target="#SS.5.7.51-n1">Ḍalhaṇa recorded
@@ -5796,8 +5824,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">striyo vā vividhān yogān kadācit subhagecchayā || viṣakanyopayogād vā kṣaṇāj jahyād asūn naraḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.6cd" source="alignments/SS.5.1.6cd.xml"><interp type="normalization">
@@ -8618,7 +8645,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="15,29">
     <rdgGrp type="lemma" select="#K #H">
       <lem subtype="suffix">viṣavijñānīyaṃ</lem>
-      <rdg type="minor" wit="#H">vi<pb ana="dscn3305 fol327.jpg" facs="331" n="328r"/><lb n="1"/>ṣavijñānīyam</rdg>
+      <rdg type="minor" wit="#H">vi<pb ana="dscn3305 fol327.jpg" facs="331" n="328r: 1"/><lb n="1"/>ṣavijñānīyam</rdg>
     </rdgGrp>
     <rdg wit="#A">viṣavijñānīyam adhyāyaṃ</rdg>
   </app>
@@ -10189,7 +10216,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="37,44">
     <rdgGrp type="lemma" select="#K #H">
       <lem>durbale</lem>
-      <rdg type="minor" wit="#K"><caesura/> <pb ana="146r IMG_0013.JPG" facs="121" n="146r"/><lb n="1"/>durbale</rdg>
+      <rdg type="minor" wit="#K"><caesura/> <pb ana="146r IMG_0013.JPG" facs="121" n="146r: 1"/><lb n="1"/>durbale</rdg>
       <rdg type="minor" wit="#H"><caesura/> durbbale</rdg>
     </rdgGrp>
     <rdg wit="#A"><caesura/> durvarṇe</rdg>
@@ -11825,7 +11852,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="57,63">
     <rdgGrp type="lemma" select="#K #H">
       <lem>śūyaty</lem>
-      <rdg type="minor" wit="#K"><unclear>śū</unclear><pb ana="147r IMG_0022.JPG" facs="123" n="147r"/><lb n="1"/>ya<unclear>ty </unclear></rdg>
+      <rdg type="minor" wit="#K"><unclear>śū</unclear><pb ana="147r IMG_0022.JPG" facs="123" n="147r: 1"/><lb n="1"/>ya<unclear>ty </unclear></rdg>
     </rdgGrp>
     <rdg wit="#A">tāṃ yāty</rdg>
   </app>
@@ -12990,7 +13017,7 @@ Can't find file for NE-Bikaner_RORI_5157.
     <rdgGrp type="lemma" select="#Kpc #H">
       <lem>tasmād viṣahataṃ</lem>
       <rdg type="minor" wit="#Kpc"><caesura/> tasmād viṣahataṃ</rdg>
-      <rdg type="minor" wit="#H"><caesura/> tasmād vi<pb ana="dscn3311 fol 333.jpg upper" facs="337" n="333v"/><lb n="1"/>ṣahataṃ</rdg>
+      <rdg type="minor" wit="#H"><caesura/> tasmād vi<pb ana="dscn3311 fol 333.jpg upper" facs="337" n="333v: 1"/><lb n="1"/>ṣahataṃ</rdg>
     </rdgGrp>
     <rdg wit="#Kac"/>
   </app>
@@ -13722,7 +13749,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="5,13">
     <rdgGrp type="lemma" select="#K #H">
       <lem>tebhyo na</lem>
-      <rdg type="minor" wit="#K">tebhyo<pb ana="148r IMG_0025.JPG" facs="125" n="148r"/><lb n="1"/><unclear reason="torn"> na </unclear></rdg>
+      <rdg type="minor" wit="#K">tebhyo<pb ana="148r IMG_0025.JPG" facs="125" n="148r: 1"/><lb n="1"/><unclear reason="torn"> na </unclear></rdg>
     </rdgGrp>
     <rdg wit="#A">tebhyo 'sti no</rdg>
   </app>
@@ -14790,7 +14817,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="208,223">
     <rdgGrp type="lemma" select="#K #H">
       <lem>hastābharaṇakaḥ</lem>
-      <rdg type="minor" wit="#H">ha<pb n="336r" facs="339"/><lb n="1"/>stābharaṇakaḥ</rdg>
+      <rdg type="minor" wit="#H">ha<pb ana="dscn3313 fol 335.jpg lower" n="336r: 1" facs="339"/><lb n="1"/>stābharaṇakaḥ</rdg>
     </rdgGrp>
     <rdg wit="#A">hastābhara</rdg>
   </app>
@@ -15746,7 +15773,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="1084,1095">
     <rdgGrp type="lemma" select="#K #H">
       <lem>rājīmatāṃ tu</lem>
-      <rdg type="minor" wit="#H">rājī<pb n="338r" facs="341"/><lb n="1"/>matān tu</rdg>
+      <rdg type="minor" wit="#H">rājī<pb ana="dscn3315 fol 337.jpg lower" n="338r: 1" facs="341"/><lb n="1"/>matān tu</rdg>
     </rdgGrp>
     <rdg wit="#A">t | rājimatāṃ</rdg>
   </app>
@@ -16028,7 +16055,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="33,41">
     <rdgGrp type="lemma" select="#A #K">
       <lem>tadvidaḥ</lem>
-      <rdg type="minor" wit="#K">ta<pb ana="150r IMG_0015.JPG" facs="129" n="150r"/><lb n="1"/>dvidaḥ</rdg>
+      <rdg type="minor" wit="#K">ta<pb ana="150r IMG_0015.JPG" facs="129" n="150r: 1"/><lb n="1"/>dvidaḥ</rdg>
     </rdgGrp>
     <rdg wit="#H">tadviduḥ</rdg>
   </app>
@@ -16841,7 +16868,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="73,80">
     <rdgGrp type="lemma" select="#K #H">
       <lem>pāyayet</lem>
-      <rdg type="minor" wit="#K"><unclear reason="torn">pā</unclear><pb ana="150v IMG_0014.JPG" facs="131" n="150v"/><lb n="1"/>yayet</rdg>
+      <rdg type="minor" wit="#K"><unclear reason="torn">pā</unclear><pb ana="150v IMG_0014.JPG" facs="131" n="150v: 1"/><lb n="1"/>yayet</rdg>
     </rdgGrp>
     <rdg wit="#A">pāyayetāgadaṃ bhiṣak</rdg>
   </app>
@@ -17312,7 +17339,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="0,10">
     <rdgGrp type="lemma" select="#K #H">
       <lem> gavāśvayos</lem>
-      <rdg type="minor" wit="#H">gavāśva<pb n="340r" facs="343"/><lb n="1"/>yos</rdg>
+      <rdg type="minor" wit="#H">gavāśva<pb ana="dscn3317 fol 339.jpg lower" n="340r: 1" facs="343"/><lb n="1"/>yos</rdg>
     </rdgGrp>
     <rdg wit="#A"/>
   </app>
@@ -18297,7 +18324,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="64,76">
     <rdgGrp type="lemma" select="#K #H">
       <lem>vastrāntarān</lem>
-      <rdg type="minor" wit="#K"><caesura/> vastrā<pb ana="151r IMG_0018.JPG" facs="132" n="151r"/><lb n="1"/>ntarāṃ</rdg>
+      <rdg type="minor" wit="#K"><caesura/> vastrā<pb ana="151r IMG_0018.JPG" facs="132" n="151r: 1"/><lb n="1"/>ntarāṃ</rdg>
       <rdg type="minor" wit="#H"><caesura/> vastrāntarān</rdg>
     </rdgGrp>
     <rdg wit="#A"><caesura/> antarvastraṃ</rdg>
@@ -19221,7 +19248,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="16,22">
     <rdgGrp type="lemma" select="#K #H">
       <lem>kadalī</lem>
-      <rdg type="minor" wit="#H">ka<pb ana="dscn3319 fol 341.jpg" facs="345" n="342r"/><lb n="1"/>dalī</rdg>
+      <rdg type="minor" wit="#H">ka<pb ana="dscn3319 fol 341.jpg" facs="345" n="342r: 1"/><lb n="1"/>dalī</rdg>
     </rdgGrp>
     <rdg wit="#A">kaṭabhī</rdg>
   </app>
@@ -20202,7 +20229,7 @@ Can't find file for NE-Bikaner_RORI_5157.
     <rdgGrp type="lemma" select="#K #H">
       <lem> lihyāt tatra</lem>
       <rdg type="minor" wit="#K">lihyāt tatra<cb n="1"/></rdg>
-      <rdg type="minor" wit="#H">lihyāt ta<pb n="343r" facs="346"/><lb n="1"/>tra</rdg>
+      <rdg type="minor" wit="#H">lihyāt ta<pb ana="dscn3320 fol 342.jpg lower" n="343r: 1" facs="346"/><lb n="1"/>tra</rdg>
     </rdgGrp>
     <rdg wit="#A">kṣaudropetāḥ</rdg>
   </app>
@@ -21126,7 +21153,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="69,85">
     <rdgGrp type="lemma" select="#A #H">
       <lem>saṃjñāvahāśritaḥ</lem>
-      <rdg type="minor" wit="#H">saṃjñāvahā<pb n="344r" facs="347"/><lb n="1"/>śritaḥ</rdg>
+      <rdg type="minor" wit="#H">saṃjñāvahā<pb ana="dscn3321 fol 343.jpg lower" n="344r: 1" facs="347"/><lb n="1"/>śritaḥ</rdg>
     </rdgGrp>
     <rdg wit="#K">
       <unclear reason="eccentric_ductus"> srotrovalāśritaḥ</unclear>
@@ -21343,14 +21370,13 @@ Can't find file for NE-Bikaner_RORI_5157.
     </rdgGrp>
     <rdg wit="#A">jalatrāsaṃ tu</rdg>
   </app>
-  <app loc="15,26">
-    <lem>vidyād ṛṣṭaṃ</lem>
-    <rdg wit="#A">vidyāt taṃ riṣṭaṃ</rdg>
-    <rdgGrp select="#K #H">
-      <rdg type="main">vidyād daṣṭaṃ</rdg>
+  <app loc="15,27">
+    <rdgGrp type="lemma" select="#K #H">
+      <lem>vidyād daṣṭaṃ</lem>
       <rdg type="minor" wit="#K">vidyād daṣṭaṃ<cb n="1"/></rdg>
       <rdg type="minor" wit="#H">vidyād da<lb n="4"/>ṣṭan</rdg>
     </rdgGrp>
+    <rdg wit="#A">vidyāt taṃ riṣṭaṃ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.7.49cd" source="alignments/SS.5.7.49cd.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -21802,7 +21828,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="32,44">
     <rdgGrp type="lemma" select="#K #H">
       <lem>cirāt || svāhā</lem>
-      <rdg type="minor" wit="#K">cirāt || <pb ana="153r IMG_0019.JPG" facs="137" n="153r"/><lb n="1"/>svāhā</rdg>
+      <rdg type="minor" wit="#K">cirāt || <pb ana="153r IMG_0019.JPG" facs="137" n="153r: 1"/><lb n="1"/>svāhā</rdg>
       <rdg type="minor" wit="#H">cirāt svāhā</rdg>
     </rdgGrp>
     <rdg wit="#A">cirā</rdg>
@@ -22091,7 +22117,7 @@ Can't find file for NE-Bikaner_RORI_5157.
     <rdgGrp type="lemma" select="#K #H">
       <lem>viṣān sarvān pramucyate</lem>
       <rdg type="minor" wit="#K">viṣān sarvā<cb n="2"/>n pramucyate</rdg>
-      <rdg type="minor" wit="#H">vi<pb n="345r" facs="348"/><lb n="1"/>ṣān sarvvān pramucyate</rdg>
+      <rdg type="minor" wit="#H">vi<pb ana="dscn3322 fol 344.jpg lower" n="345r: 1" facs="348"/><lb n="1"/>ṣān sarvvān pramucyate</rdg>
     </rdgGrp>
     <rdg wit="#A">t viṣāt saṃpratimucyate</rdg>
   </app>
@@ -22484,7 +22510,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="57,66">
     <rdgGrp type="lemma" select="#K #H">
       <lem>pṛthvīkām</lem>
-      <rdg type="minor" wit="#H">pṛthvīkā<pb n="345v" facs="349"/><lb n="1"/>m</rdg>
+      <rdg type="minor" wit="#H">pṛthvīkā<pb ana="dscn3323 fol 345.jpg upper" n="345v: 1" facs="349"/><lb n="1"/>m</rdg>
     </rdgGrp>
     <rdg wit="#A">pṛthvikām</rdg>
   </app>
@@ -24685,7 +24711,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="48,61">
     <rdgGrp type="lemma" select="#H">
       <lem>roṣasaṃyuktaṃ</lem>
-      <rdg type="minor" wit="#H">roṣa<pb ana="dscn3325 fol 347 lower" n="348r" facs="351"/><lb n="1"/>saṃyuktaṃ</rdg>
+      <rdg type="minor" wit="#H">roṣa<pb ana="dscn3325 fol 347 lower" n="348r: 1" facs="351"/><lb n="1"/>saṃyuktaṃ</rdg>
     </rdgGrp>
     <rdg wit="#K">roṣasaṃyuktāṃ</rdg>
   </app>
@@ -26153,7 +26179,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="65,72">
     <rdgGrp type="lemma" select="#K #H">
       <lem>niṣyā vā</lem>
-      <rdg type="minor" wit="#H">ni<pb ana="dscn3326 fol 348.jpg lower" n="349r" facs="352"/><lb n="1"/>ṣyā vā</rdg>
+      <rdg type="minor" wit="#H">ni<pb ana="dscn3326 fol 348.jpg lower" n="349r: 1" facs="352"/><lb n="1"/>ṣyā vā</rdg>
     </rdgGrp>
     <rdg wit="#A">niśā vā</rdg>
   </app>
@@ -26453,7 +26479,7 @@ Can't find file for NE-Bikaner_RORI_5157.
     <rdgGrp type="lemma" select="#A #H">
       <lem>tat saptame 'tyarthaparītagātraṃ</lem>
       <rdg type="minor" wit="#A"><caesura/> tat saptame 'tyarthaparītagātraṃ</rdg>
-      <rdg type="minor" wit="#H"><caesura/> tat saptame<pb n="349v" facs="353"/><lb n="1"/> tyarthaparītagātraṃ</rdg>
+      <rdg type="minor" wit="#H"><caesura/> tat saptame<pb ana="dscn3327 fol 349.jpg upper" n="349v: 1" facs="353"/><lb n="1"/> tyarthaparītagātraṃ</rdg>
     </rdgGrp>
     <rdg wit="#K"><caesura/> tat same tyarthaparītagātraṃ</rdg>
   </app>
@@ -27014,7 +27040,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="40,55">
     <rdgGrp type="lemma" select="#K">
       <lem>kṛṣṇāgnimukhyau</lem>
-      <rdg type="minor" wit="#K"><caesura/> kṛ<pb ana="156r IMG_0024.JPG" facs="143" n="156r"/><lb n="1"/>ṣṇāgnimukhyau</rdg>
+      <rdg type="minor" wit="#K"><caesura/> kṛ<pb ana="156r IMG_0024.JPG" facs="143" n="156r: 1"/><lb n="1"/>ṣṇāgnimukhyau</rdg>
     </rdgGrp>
     <rdg wit="#A"><caesura/> kṛṣṇāgnivarṇā</rdg>
     <rdg wit="#H"><caesura/> kṛṣṇāgnimukhyā</rdg>
@@ -27164,7 +27190,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="31,38">
     <rdgGrp type="lemma" select="#K #H">
       <lem>kṣaraty</lem>
-      <rdg type="minor" wit="#H">kṣa<pb ana="dscn3328 fol 350.jpg" n="350v" facs="354"/><lb n="1"/>raty</rdg>
+      <rdg type="minor" wit="#H">kṣa<pb ana="dscn3328 fol 350.jpg" n="350v: 1" facs="354"/><lb n="1"/>raty</rdg>
     </rdgGrp>
     <rdg wit="#A">sravati</rdg>
   </app>
@@ -27877,7 +27903,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="0,13">
     <rdgGrp type="lemma" select="#K #H">
       <lem> kṛcchrasādhyā</lem>
-      <rdg type="minor" wit="#K">kṛ<pb ana="156v IMG_0025.JPG" facs="144" n="156v"/><lb n="1"/>cchrasādhyā</rdg>
+      <rdg type="minor" wit="#K">kṛ<pb ana="156v IMG_0025.JPG" facs="144" n="156v: 1"/><lb n="1"/>cchrasādhyā</rdg>
     </rdgGrp>
     <rdg wit="#A">kṛcchrasādhya</rdg>
   </app>
@@ -28939,7 +28965,7 @@ Can't find file for NE-Bikaner_RORI_5157.
   <app loc="4,20">
     <rdgGrp type="lemma" select="#K #H">
       <lem>indraprabhāvasya</lem>
-      <rdg type="minor" wit="#H">i<pb n="352v" facs="356"/><lb n="1"/>ndraprabhāvasya</rdg>
+      <rdg type="minor" wit="#H">i<pb ana="dscn3330 fol 352.jpg upper" n="352v: 1" facs="356"/><lb n="1"/>ndraprabhāvasya</rdg>
     </rdgGrp>
     <rdg wit="#A">indraprabhāva</rdg>
   </app>
