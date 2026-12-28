@@ -1149,7 +1149,7 @@
 
               ṣaṣṭhe sañjñāpraṇāśaś ca bhṛśaṃ cāpy atisāryate ||
               <caesura/>
-              skandhapṛṣṭhakaṭībhaṅgāḥ sannirodhaś ca
+              skandhapṛṣṭhakaṭībhaṅgāḥ<anchor xml:id="SS.5.2.39-n1"/> sannirodhaś ca
               saptame || </l>
             <trailer xml:lang="en">[cf. 1938 ed. 5.2.39]</trailer>
           </lg>
@@ -1595,7 +1595,7 @@
 
           <lg xml:id="SS.5.3.24"><l>
 
-              evam eva viṣaṃ yad yad dravyam prāpyāvatiṣṭhate |
+              evam eva viṣaṃ yad yad<anchor xml:id="SS.5.3.24-n1"/> dravyam prāpyāvatiṣṭhate |
               <caesura/>
               svabhāvād eva tat tasya rasaṃ samanuvartate |</l>
             <trailer xml:lang="en">[cf. 1938 ed. 5.3.24]</trailer>
@@ -3306,7 +3306,7 @@
 
           <lg xml:id="SS.5.7.49ab"><l>
 
-              jalatrāsaṃ tu taṃ vidyād ṛṣṭaṃ tad api kīrttitam |</l>
+              jalatrāsaṃ tu taṃ vidyād daṣṭaṃ<anchor xml:id="SS.5.7.49ab-n1"/> tad api kīrttitam |</l>
             <trailer xml:lang="en">[cf. 1938 ed. 5.7.49ab]</trailer>
           </lg>
 
@@ -4998,6 +4998,15 @@
       copied from K or a very close intermediate witness that
       copied the error of K.</note>
   </standOff>
+  <standOff corresp="#SS.5.2.39" type="Emendation">
+    <note xml:lang="en" target="#SS.5.2.39-n1">We emend <foreign>skanda-</foreign> to
+      <foreign>skandha-</foreign>, "shoulder", and <foreign>-kaṭībhāgāḥ</foreign> to
+      <foreign>-kaṭībhaṅgāḥ</foreign>, against K and H. With <foreign>-bhāgāḥ</foreign>,
+      "parts", the line names no symptom. The vulgate has the singular
+      <foreign>skandhapṛṣṭhakaṭībhaṅgaḥ</foreign>, as do <emph>Aṣṭāṅgahṛdayasaṃhitā</emph>
+      Utt.35.16 and <emph>Aṣṭāṅgasaṅgraha</emph> Utt.40.50, on the same seventh stage. We
+      keep the plural of the Nepalese witnesses.</note>
+  </standOff>
   <standOff corresp="#SS.5.2.40" type="Note">
     <note xml:lang="en" target="#SS.5.2.40-n1"> The reading of
       the K witness is grammatically clearer than the vulgate.
@@ -5033,6 +5042,15 @@
         piṣṭvā surayā 'numārgam/ siñcet tathā mṛtsahitābhir
         adbhir mārgo 'sti nānyo yadi tena gacchet</foreign> SS
       5.3.12 (Ācārya 1938: 568).</note>
+  </standOff>
+  <standOff corresp="#SS.5.3.24" type="Emendation">
+    <note xml:lang="en" target="#SS.5.3.24-n1">We adopt <foreign>yad yad dravyam</foreign>
+      from the vulgate. H has <foreign>sadyo dravyam</foreign>; K has <foreign>sadya
+      dravyam</foreign>, with signs of overwriting. The relative gives
+      <foreign>tasya</foreign> its antecedent, and it answers the repeated <foreign>teṣu
+      teṣu</foreign> and <foreign>tan tan</foreign> of the preceding verse. Ḍalhaṇa's
+      explanation also has <foreign>yad yad dravyam</foreign>. The reading of H, "poison, on
+      reaching a substance, at once settles there", is possible.</note>
   </standOff>
   <standOff corresp="#SS.5.3.32cd" type="Notes">
     <note xml:lang="en" target="#SS.5.3.32cd-n1">Vulgate verse
@@ -5339,6 +5357,16 @@
       <foreign>cāṅge syuḥ</foreign> is almost certainly
       erroneous but emendations such as <foreign>cāṅgeṣu,
         cāṅgasya</foreign> do not help materially.</note>
+  </standOff>
+  <standOff corresp="#SS.5.7.49ab" type="Notes">
+    <note xml:lang="en" target="#SS.5.7.49ab-n1">We keep <foreign>daṣṭaṃ</foreign>,
+      "bitten", with K and H. The vulgate has <foreign>riṣṭaṃ</foreign>, "a sign of
+      impending death". <emph>Aṣṭāṅgahṛdayasaṃhitā</emph> Utt.38.15--16 describes the same
+      patient, who is not bitten but fears water, and says <foreign>jalasantrāsanāmānaṃ
+      daṣṭaṃ tam api varjayet</foreign>: he too is to be refused, as one who is bitten. Its
+      preceding line, <foreign>adaṣṭo 'pi śabdasaṃsparśadarśanaiḥ</foreign>, is also close
+      to the Nepalese 5.7.48cd and not to the vulgate. Ḍalhaṇa on 5.7.48 reports that
+      Gayadāsa read <foreign>yadi trasyaty adaṣṭo 'pi</foreign> there.</note>
   </standOff>
   <standOff corresp="#SS.5.7.51" type="Notes">
     <note xml:lang="en" target="#SS.5.7.51-n1">Ḍalhaṇa recorded
