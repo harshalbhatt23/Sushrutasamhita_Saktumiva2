@@ -2567,7 +2567,7 @@
                     </lg>
 
                     <lg xml:id="SS.4.4.23">
-                        <l> kṣīrāṇi māṃsāni rasāḥ snehānvitañ caa yat |
+                        <l> kṣīrāṇi māṃsāni rasāḥ snehāḥ snehānvitañ ca yat |
                             <caesura/>
                              bhojanāni phalāmlāni snigdhāni lavaṇāni ca || </l>
                         <trailer xml:lang="en">[cf. 1938 ed. 4.4.23]</trailer>
@@ -7828,8 +7828,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.1.3" source="alignments/SS.4.1.3.xml"><interp type="normalization">
@@ -8068,7 +8067,7 @@
   <app loc="5,21">
     <rdgGrp type="lemma" select="#H">
       <lem>śyāvāruṇābhabhas</lem>
-      <rdg type="minor" wit="#H">śyāvāruṇābha<pb n="200r" facs="204"/>bhas</rdg>
+      <rdg type="minor" wit="#H">śyāvāruṇābha<pb ana="dscn3178 fol 200.jpg lower" n="200r: 1" facs="204"/>bhas</rdg>
     </rdgGrp>
     <rdg wit="#A">śyāvāruṇābhas</rdg>
   </app>
@@ -8218,7 +8217,7 @@
   <app loc="890,902">
     <rdgGrp type="lemma" select="#H">
       <lem>saraktasrāvī</lem>
-      <rdg type="minor" wit="#H">sara<pb n="200v" facs="204"/>ktasrāvī</rdg>
+      <rdg type="minor" wit="#H">sara<pb ana="dscn3178 fol 200.jpg upper" n="200v: 1" facs="204"/>ktasrāvī</rdg>
     </rdgGrp>
     <rdg wit="#A">saraktapāṇḍusrāvī</rdg>
   </app>
@@ -9769,8 +9768,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">vraṇeṣu kṣīṇamāṃseṣu tanusrāviṣv apākiṣu | <caesura/> todakāṭhinyapāruṣyaśūlavepathumatsu ca</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.1.52" source="alignments/SS.4.1.52.xml"><interp type="normalization">
@@ -9875,7 +9873,7 @@
   <app loc="63,71">
     <rdgGrp type="lemma" select="#H">
       <lem>gambhīrā</lem>
-      <rdg type="minor" wit="#H">gambhīrā<pb n="203v" facs="207"/></rdg>
+      <rdg type="minor" wit="#H">gambhīrā<pb ana="dscn3181 fol 203.jpg upper" n="203v: 1" facs="207"/></rdg>
     </rdgGrp>
     <rdg wit="#A">gambhīrān</rdg>
   </app>
@@ -11104,8 +11102,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kumbhe+anyasmin nikhāte tu taṃ kumbham atha yojayet| mukhaṃ mukhena sandhāya gomayair dāhayet tataḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.1.92" source="alignments/SS.4.1.92.xml"><interp type="normalization">
@@ -11129,8 +11126,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yaḥ snehaś cyavate tasmād grāhayet taṃ śanair bhiṣak| grāmyānūpaśaphān dagdhvā sūkṣmacūrṇāni kārayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.1.93" source="alignments/SS.4.1.93.xml"><interp type="normalization">
@@ -11278,7 +11274,7 @@
   <app loc="42,56">
     <rdgGrp type="lemma" select="#H">
       <lem>kāsīsamadhukaṃ</lem>
-      <rdg type="minor" wit="#H"><caesura/> kāsīsama<pb n="205v" facs="209"/>dhukaṃ</rdg>
+      <rdg type="minor" wit="#H"><caesura/> kāsīsama<pb ana="dscn3183 fol 205.jpg upper" n="205v: 1" facs="209"/>dhukaṃ</rdg>
     </rdgGrp>
     <rdg wit="#A">kāsīsaṃ madhukaṃ</rdg>
   </app>
@@ -11715,8 +11711,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kadalīdīrghavṛntābhyāṃ bhasmālaṃ lavaṇaṃ śamībījaṃ śītodapiṣṭaṃ vā romaśātanam ācaret</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.1.108" source="alignments/SS.4.1.108.xml"><interp type="normalization">
@@ -11740,8 +11735,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">āgāragodhikāpucchaṃ rambhā ''ālaṃ bījam aiṅgudam | <caesura/> dagdhvā tadbhasmatailāmbu sūryapakvaṃ kacāntakṛt</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.1.109" source="alignments/SS.4.1.109.xml"><interp type="normalization">
@@ -12155,7 +12149,7 @@
   <app loc="40,56">
     <rdgGrp type="lemma" select="#Hpc">
       <lem>svasurasādihitas</lem>
-      <rdg type="minor" wit="#Hpc"><caesura/> svasurasādihi<pb n="206v" facs="210"/>tas</rdg>
+      <rdg type="minor" wit="#Hpc"><caesura/> svasurasādihi<pb ana="dscn3184 fol 206.jpg upper" n="206v: 1" facs="210"/>tas</rdg>
     </rdgGrp>
     <rdg wit="#A">jāyate | <caesura/> surasādir hitas</rdg>
     <rdg wit="#Hac"><caesura/> svarasādihitas</rdg>
@@ -12722,8 +12716,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">gaṇoktam api yad dravyaṃ bhaved vyādhāv ayaugikam | <caesura/> tad uddhared yaugikaṃ tu prakṣiped apy akīrtitam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.1.138" source="alignments/SS.4.1.138.xml"><interp type="normalization">
@@ -12747,8 +12740,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">upadravās tu vividhā vraṇasya vraṇitasya ca | <caesura/> tatra gandhādayaḥ pañca vraṇasyopadravāḥ smṛtāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.1.139" source="alignments/SS.4.1.139.xml"><interp type="normalization">
@@ -12772,8 +12764,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">jvarātisārau mūrcchā ca hikkā cchardir arocakaḥ | <caesura/> śvāsakāsāvipākāś ca tṛṣṇā ca vraṇitasya tu</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.1.140" source="alignments/SS.4.1.140.xml"><interp type="normalization">
@@ -12910,8 +12901,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.2.3" source="alignments/SS.4.2.3.xml"><interp type="normalization">
@@ -12980,7 +12970,7 @@
   <app loc="46,54">
     <rdgGrp type="lemma" select="#H">
       <lem>bhavaṃti</lem>
-      <rdg type="minor" wit="#H"><caesura/> bhavaṃ<pb n="208r" facs="211"/><lb n="1"/>ti</rdg>
+      <rdg type="minor" wit="#H"><caesura/> bhavaṃ<pb ana="dscn3185 fol 207.jpg lower" n="208r: 1" facs="211"/><lb n="1"/>ti</rdg>
     </rdgGrp>
     <rdg wit="#A"/>
   </app>
@@ -14575,8 +14565,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">baddhvā vraṇaṃ sujīrṇe+anne sarpiṣaḥ pānam iṣyate| snehapānād ṛte cāpi payaḥpānaṃ vidhīyate</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.2.48" source="alignments/SS.4.2.48.xml"><interp type="normalization">
@@ -14600,8 +14589,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">śarkarāmadhuyaṣṭibhyāṃ lākṣayā vā śvadaṃṣṭrayā| citrāsamanvitaṃ caiva rujādāhavināśanam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.2.49" source="alignments/SS.4.2.49.xml"><interp type="normalization">
@@ -14993,8 +14981,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">hastapādeṣu saṃgṛhya samutthāpya mahābalāḥ| bhavaty antaḥpraveśas tu yathā nirdhunuyus tathā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.2.60" source="alignments/SS.4.2.60.xml"><interp type="normalization">
@@ -15649,8 +15636,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">tālīśaṃ padmakaṃ māṃsī hareṇvagurucandanam | <caesura/> haridre padmabījāni sośīraṃ madhukaṃ ca taiḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.2.76" source="alignments/SS.4.2.76.xml"><interp type="normalization">
@@ -16311,8 +16297,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">saindhavatrivṛderaṇḍapatrakalkas tu vātike | <caesura/> trivṛddharidrāmadhukakalkaḥ paitte tilair yutaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.2.94" source="alignments/SS.4.2.94.xml"><interp type="normalization">
@@ -16526,8 +16511,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.3.3" source="alignments/SS.4.3.3.xml"><interp type="normalization">
@@ -16726,8 +16710,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">sādhāraṇeṣu kartavyaṃ pañcame pañcame 'hani</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.3.8.add1" source="alignments/SS.4.3.8.add1.xml"><interp type="normalization">
@@ -16795,7 +16778,7 @@
   <app loc="0,15">
     <rdgGrp type="lemma" select="#H">
       <lem> tatrātiśithilaṃ</lem>
-      <rdg type="minor" wit="#H">tatrā<pb n="212v" facs="216"/>tiśithilaṃ</rdg>
+      <rdg type="minor" wit="#H">tatrā<pb ana="dscn3190 fol 212.jpg upper" n="212v: 1" facs="216"/>tiśithilaṃ</rdg>
     </rdgGrp>
     <rdg wit="#A">āgneyeṣu tryahā tu kuryād bhagnadoṣavaśena vā | <caesura/> tatrātiśithilaṃ</rdg>
   </app>
@@ -16918,8 +16901,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">pariṣekaṃ pradehaṃ ca vidadhyāc chītam eva ca | <caesura/> gṛṣṭikṣīraṃ sasarpiṣkaṃ madhurauṣadhasādhitam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.3.14" source="alignments/SS.4.3.14.xml"><interp type="normalization">
@@ -17132,8 +17114,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">abhighāte hṛte sandhiḥ svāṃ yāti prakṛtiṃ punaḥ | <caesura/> ghṛtadigdhena paṭṭena veṣṭayitvā yathāvidhi</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.3.22" source="alignments/SS.4.3.22.xml"><interp type="normalization">
@@ -17958,8 +17939,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">utpalasya ca nālena kṣīrapānaṃ vidhīyate</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.3.43cd" source="alignments/SS.4.3.43cd.xml"><interp type="normalization">
@@ -18398,8 +18378,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kalpayen nirgataṃ śuṣkaṃ vraṇānte 'sthi samāhitaḥ | <caesura/> sandhyante vā kriyāṃ kuryāt savraṇe vraṇabhagnavat</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.3.54" source="alignments/SS.4.3.54.xml"><interp type="normalization">
@@ -19057,8 +19036,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.4.3" source="alignments/SS.4.4.3.xml"><interp type="normalization">
@@ -19753,17 +19731,6 @@
     </rdgGrp>
     <rdg wit="#A"/>
   </app>
-  <app loc="19,30">
-    <lem>snehānvitañ</lem>
-    <rdgGrp select="#A #H">
-      <rdg type="main">snehāḥ snehānvitaṃ</rdg>
-      <rdg type="minor" wit="#H">snehāḥ snehānvitañ</rdg>
-    </rdgGrp>
-  </app>
-  <app loc="30,36">
-    <lem>caa yat</lem>
-    <rdg wit="#A #H">ca yat</rdg>
-  </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.4.24" source="alignments/SS.4.4.24.xml"><interp type="normalization">
   <desc type="tagfilters">
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">head</tag>
@@ -20366,8 +20333,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">bhavati cātra <caesura/> viṣyandanād uṣṇabhāvād doṣāṇāṃ ca vipācanāt | <caesura/> saṃskārapācanāc cedaṃ vātarogeṣu śasyate</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.4.trailer" source="alignments/SS.4.4.trailer.xml"><interp type="normalization">
@@ -20440,8 +20406,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.5.3" source="alignments/SS.4.5.3.xml"><interp type="normalization">
@@ -20728,7 +20693,7 @@
   <app loc="135,153">
     <rdgGrp type="lemma" select="#H">
       <lem>saṃsṛṣṭabhaktavāte</lem>
-      <rdg type="minor" wit="#H">saṃsṛṣṭabhaktavāte<pb n="218v" facs="222"/><lb n="1"/></rdg>
+      <rdg type="minor" wit="#H">saṃsṛṣṭabhaktavāte<pb ana="dscn3196 fol 218.jpg upper" n="218v: 1" facs="222"/><lb n="1"/></rdg>
     </rdgGrp>
     <rdg wit="#A">pratisaṃsṛṣṭabhaktaṃ vāta</rdg>
   </app>
@@ -20824,7 +20789,7 @@
   <app loc="1019,1065">
     <rdgGrp type="lemma" select="#H">
       <lem>mātuluṅgāmlasaindhavaghṛtamiśramadhuśigrumūlam</lem>
-      <rdg type="minor" wit="#H">mātuluṅgāmlasaindhavaghṛtami<pb n="219r" facs="222"/><lb n="1"/>śramadhuśigrumūlam</rdg>
+      <rdg type="minor" wit="#H">mātuluṅgāmlasaindhavaghṛtami<pb ana="dscn3196 fol 218.jpg lower" n="219r: 1" facs="222"/><lb n="1"/>śramadhuśigrumūlam</rdg>
     </rdgGrp>
     <rdg wit="#A">mātuluṅgāmlasaindhavaghṛtamiśraṃ madhuśigrumūlam</rdg>
   </app>
@@ -21221,7 +21186,7 @@
   <app loc="631,652">
     <rdgGrp type="lemma" select="#H">
       <lem>suṣavīkvāthasiddhaṃ vā</lem>
-      <rdg type="minor" wit="#H">suṣavīkvāthasiddhaṃ<g ref="#newa-gap-filler"/> <pb n="220r" facs="223"/><lb n="1"/>vā</rdg>
+      <rdg type="minor" wit="#H">suṣavīkvāthasiddhaṃ<g ref="#newa-gap-filler"/> <pb ana="dscn3197 fol 219.jpg lower" n="220r: 1" facs="223"/><lb n="1"/>vā</rdg>
     </rdgGrp>
     <rdg wit="#A">kākolyādikvāthakalkasiddhaṃ vā; suṣavīkvāthakalkasiddhaṃ vā, kāravellakakvāthamātrasiddhaṃ vā</rdg>
   </app>
@@ -21287,8 +21252,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">( | paṭolatriphalābhīruguḍūcīkaṭukākṛtam | <caesura/> kvāthaṃ pītvā jayaty āśu vātaśoṇitajāṃ rujam ||)</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.5.14" source="alignments/SS.4.5.14.xml"><interp type="normalization">
@@ -21788,8 +21752,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">apatantrakāturaṃ nāpatarpayet, vamanānuvāsanāsthāpanāni na niṣeveta, vātaśleṣmoparuddhocchvāsaṃ tīkṣṇaiḥ pradhmāpanair mokṣayet, tumburupuṣkarāhvahiṅgvamlavetasapathyālavaṇatrayaṃ yavakvāthena pātuṃ prayacchet, pathyāśatārdhe sauvarcaladvipale caturguṇe payasi sarpiḥprasthaṃ siddhaṃ; vātaśleṣmāpanuc ca karma kuryāt</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.5.22" source="alignments/SS.4.5.22.xml"><interp type="normalization">
@@ -21922,7 +21885,7 @@
   <app loc="91,98">
     <rdgGrp type="lemma" select="#H">
       <lem subtype="infix">dhamanī</lem>
-      <rdg type="minor" wit="#H">dhama<pb n="221v" facs="225"/><lb n="1"/>nī</rdg>
+      <rdg type="minor" wit="#H">dhama<pb ana="dscn3199 fol 221.jpg upper" n="221v: 1" facs="225"/><lb n="1"/>nī</rdg>
     </rdgGrp>
     <rdg wit="#A">dhamanīgatavāta</rdg>
   </app>
@@ -22542,7 +22505,7 @@
   <app loc="51,57">
     <rdgGrp type="lemma" select="#H">
       <lem subtype="suffix">mūtrān</lem>
-      <rdg type="minor" wit="#H">mū<pb n="222v" facs="226"/><lb n="1"/>trān</rdg>
+      <rdg type="minor" wit="#H">mū<pb ana="dscn3200 fol 222.jpg upper" n="222v: 1" facs="226"/><lb n="1"/>trān</rdg>
     </rdgGrp>
     <rdg wit="#A">mūtra</rdg>
   </app>
@@ -22610,8 +22573,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">śuṣkamūlakayūṣeṇa paṭolasya rasena vā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.5.38cd" source="alignments/SS.4.5.38cd.xml"><interp type="normalization">
@@ -22698,8 +22660,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">sugandhiḥ sulaghuḥ sūkṣmas tīkṣṇoṣṇaḥ kaṭuko rase | <caesura/> kaṭupākaḥ saro hṛdyo gugguluḥ snigdhapicchilaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.5.41" source="alignments/SS.4.5.41.xml"><interp type="normalization">
@@ -22723,8 +22684,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">sa navo bṛṃhaṇo vṛṣyaḥ purāṇas tv apakarṣaṇaḥ | <caesura/> taikṣṇyauṣṇyāt kaphavātaghnaḥ saratvān malapittanut</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.5.42" source="alignments/SS.4.5.42.xml"><interp type="normalization">
@@ -22748,8 +22708,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">saugandhyāt pūtikoṣṭhaghnaḥ saukṣmyāc cānaladīpanaḥ | <caesura/> taṃ prātas triphalādārvīpaṭolakuśavāribhiḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.5.43" source="alignments/SS.4.5.43.xml"><interp type="normalization">
@@ -22773,8 +22732,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">pibed āvāpya vā mūtraiḥ kṣārair uṣṇodakena vā | <caesura/> jīrṇe yūṣarasaiḥ kṣīrair bhuñjāno hanti māsataḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.5.44" source="alignments/SS.4.5.44.xml"><interp type="normalization">
@@ -22798,8 +22756,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">gulmaṃ meham udāvartam udaraṃ sabhagandaram | <caesura/> kṛmikaṇḍvaruciśvitrāṇy arbudaṃ granthim eva ca</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.5.45" source="alignments/SS.4.5.45.xml"><interp type="normalization">
@@ -22823,8 +22780,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">nāḍyāḍhyavātaśvayathūn kuṣṭhaduṣṭavraṇāṃś ca saḥ | <caesura/> koṣṭhasandhyasthigaṃ vāyuṃ vṛkṣam indrāśanir yathā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.5.trailer" source="alignments/SS.4.5.trailer.xml"><interp type="normalization">
@@ -23433,7 +23389,7 @@
   <app loc="296,304">
     <rdgGrp type="lemma" select="#H">
       <lem>snighdam</lem>
-      <rdg type="minor" wit="#H">snighda<pb n="224r" facs="227"/>m</rdg>
+      <rdg type="minor" wit="#H">snighda<pb ana="dscn3201 fol 223.jpg lower" n="224r: 1" facs="227"/>m</rdg>
     </rdgGrp>
     <rdg wit="#A">snigdham</rdg>
   </app>
@@ -23652,7 +23608,7 @@
   <app loc="362,393">
     <rdgGrp type="lemma" select="#H">
       <lem>arddhāṅguṣṭhoparivṛttakarṇṇikam</lem>
-      <rdg type="minor" wit="#H">arddhāṅguṣṭhoparivṛttaka<pb n="224v" facs="228"/>rṇṇikam</rdg>
+      <rdg type="minor" wit="#H">arddhāṅguṣṭhoparivṛttaka<pb ana="dscn3202 fol 224.jpg upper" n="224v: 1" facs="228"/>rṇṇikam</rdg>
     </rdgGrp>
     <rdg wit="#A">toparivṛttakarṇikam</rdg>
   </app>
@@ -24219,7 +24175,7 @@
   <app loc="298,325">
     <rdgGrp type="lemma" select="#H">
       <lem>pañcābhivarddhayed āsatād iti</lem>
-      <rdg type="minor" wit="#H">pañcā<pb n="226v" facs="229"/>bhivarddhayed āsatād iti</rdg>
+      <rdg type="minor" wit="#H">pañcā<pb ana="dscn3203 fol 225.jpg upper" n="226v: 1" facs="229"/>bhivarddhayed āsatād iti</rdg>
     </rdgGrp>
     <rdg wit="#A">pañcābhivardhayed yāvat saptatir iti</rdg>
   </app>
@@ -24607,8 +24563,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.7.3" source="alignments/SS.4.7.3.xml"><interp type="normalization">
@@ -24809,7 +24764,7 @@
   <app loc="61,69">
     <rdgGrp type="lemma" select="#H">
       <lem>kaṣāyāni</lem>
-      <rdg type="minor" wit="#H">kaṣā<pb n="227r" facs="230"/>yāni</rdg>
+      <rdg type="minor" wit="#H">kaṣā<pb ana="dscn3204 fol 226.jpg lower" n="227r: 1" facs="230"/>yāni</rdg>
     </rdgGrp>
     <rdg wit="#A">kaṣāyāṇi</rdg>
   </app>
@@ -25184,7 +25139,7 @@
   <app loc="54,60">
     <rdgGrp type="lemma" select="#H">
       <lem>vījāni</lem>
-      <rdg type="minor" wit="#H">vī<pb n="227v" facs="231"/>jāni</rdg>
+      <rdg type="minor" wit="#H">vī<pb ana="dscn3205 fol 227.jpg upper" n="227v: 1" facs="231"/>jāni</rdg>
     </rdgGrp>
     <rdg wit="#A">sya bījānāṃ</rdg>
   </app>
@@ -25564,7 +25519,7 @@
   <app loc="46,54">
     <rdgGrp type="lemma" select="#H">
       <lem>karṣitam</lem>
-      <rdg type="minor" wit="#H">karṣi<pb n="228r" facs="231"/>tam</rdg>
+      <rdg type="minor" wit="#H">karṣi<pb ana="dscn3205 fol 227.jpg lower" n="228r: 1" facs="231"/>tam</rdg>
     </rdgGrp>
     <rdg wit="#A">karśitam</rdg>
   </app>
@@ -26042,7 +25997,7 @@
   <app loc="230,248">
     <rdgGrp type="lemma" select="#H">
       <lem>daśarātrād ūrddhvaṃ</lem>
-      <rdg type="minor" wit="#H">daśarātrād ū<pb n="229r" facs="232"/>rddhvaṃ</rdg>
+      <rdg type="minor" wit="#H">daśarātrād ū<pb ana="dscn3206 fol 228.jpg lower" n="229r: 1" facs="232"/>rddhvaṃ</rdg>
     </rdgGrp>
     <rdg wit="#A">rāsṛgviśuddhyarthaṃ vraṇakledanārthaṃ ca), daśarātrād ūrdhvaṃ</rdg>
   </app>
@@ -26249,7 +26204,7 @@
   <app loc="97,104">
     <rdgGrp type="lemma" select="#H">
       <lem>bbhiṣak</lem>
-      <rdg type="minor" wit="#H">vbhi<pb n="229v" facs="232"/>ṣak</rdg>
+      <rdg type="minor" wit="#H">vbhi<pb ana="dscn3206 fol 228.jpg upper" n="229v: 1" facs="232"/>ṣak</rdg>
     </rdgGrp>
     <rdg wit="#A">bhiṣak</rdg>
   </app>
@@ -27358,7 +27313,7 @@
   <app loc="0,10">
     <rdgGrp type="lemma" select="#H">
       <lem> candrārdha</lem>
-      <rdg type="minor" wit="#H"><unclear reason="illegible">candrā</unclear>rdha<pb n="230r" facs="234"/></rdg>
+      <rdg type="minor" wit="#H"><unclear reason="illegible">candrā</unclear>rdha<pb ana="dscn3208 fol 230.jpg lower" n="230r: 1" facs="234"/></rdg>
     </rdgGrp>
     <rdg wit="#A">candrārdhaṃ</rdg>
   </app>
@@ -27717,7 +27672,7 @@
   <app loc="93,102">
     <rdgGrp type="lemma" select="#H">
       <lem>vagāhye vā</lem>
-      <rdg type="minor" wit="#H">va-<pb n="231v" facs="235"/>gāhye vā</rdg>
+      <rdg type="minor" wit="#H">va-<pb ana="dscn3209 fol 231.jpg upper" n="231v: 1" facs="235"/>gāhye vā</rdg>
     </rdgGrp>
     <rdg wit="#A">vagāhyo vā</rdg>
   </app>
@@ -28080,8 +28035,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">tailaṃ ghṛtaṃ vā tatpakvaṃ bhagandaravināśanam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.8.48" source="alignments/SS.4.8.48.xml"><interp type="normalization">
@@ -28232,8 +28186,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">etad dhi syandanaṃ tailaṃ bhṛśaṃ dadyād bhagandare</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.8.51.add" source="alignments/SS.4.8.51.add.xml"><interp type="normalization">
@@ -28396,8 +28349,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.3" source="alignments/SS.4.9.3.xml"><interp type="normalization">
@@ -28421,8 +28373,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">viruddhādhyaśanāsātmyavegavighātaiḥ snehādīnāṃ cāyathārambhaiḥ pāpakriyayā purākṛtakarmayogāc ca tvagdoṣā bhavanti</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.4" source="alignments/SS.4.9.4.xml"><interp type="normalization">
@@ -28459,7 +28410,7 @@
   <app loc="90,110">
     <lem>divāsvapnavyavāyañ ca</lem>
     <rdg wit="#A">divāsvapnaṃ vyavāyaṃ ca</rdg>
-    <rdg wit="#H">divāsvapnavyavāayañ ca</rdg>
+    <rdg wit="#H">divāsvapnavyavāa<!-- <milestone n="dscn3210 fol 232 (1st half)" unit="folio"/> --> yañ ca</rdg>
   </app>
   <app loc="110,116">
     <lem wit="#H">dūrata</lem>
@@ -28655,7 +28606,7 @@
   <app loc="229,294">
     <rdgGrp type="lemma" select="#H">
       <lem>priyālasanāragvadhanimbasaptaparṇṇacitrakamaricavacākuṣṭhasiddhaṃ</lem>
-      <rdg type="minor" wit="#H">priyāla<unclear ana="part of letters seems rubbed away">sanāragvadha</unclear><milestone n="dscn3210 fol 232 (2nd half)" unit="folio"/>nimbasaptaparṇṇacitrakamaricavacākuṣṭhasiddhaṃ</rdg>
+      <rdg type="minor" wit="#H">priyāla<unclear ana="part of letters seems rubbed away">sanāragvadha</unclear><!-- <milestone n="dscn3210 fol 232 (2nd half)" unit="folio" /> --> <pb facs="236" ana="dscn3210 fol 232.jpg lower" n="233r: 7"/>nimbasaptaparṇṇacitrakamaricavacākuṣṭhasiddhaṃ</rdg>
     </rdgGrp>
     <rdg wit="#A">priyālaśālāragvadhanimbasaptaparṇacitrakamaricavacākuṣṭhasiddhaṃ</rdg>
   </app>
@@ -28882,8 +28833,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">triphalāpaṭolapicumandāṭarūṣakakaṭurohiṇīdurālabhātrāyamāṇāḥ parpaṭakaś caiteṣāṃ dvipalikān bhāgāñ jaladroṇe prakṣipya pādāv aśeṣaṃ kaṣāyam ādāya kalkapeṣyāṇīmāni bheṣajāny ardhapalikāni trāyamāṇāmustendrayavacandanakirātatiktāni pippalyaś caitāni ghṛtaprasthe samāvāpya vipacet, etat tiktakaṃ nāma sarpiḥ kuṣṭhaviṣamajvaragulmārśograhaṇīdoṣaśophapāṇḍurogavisarpaṣāṇḍhyaśamanam ūrdhvajatrugatarogaghnaṃ ceti</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.10" source="alignments/SS.4.9.10.xml"><interp type="normalization">
@@ -29139,7 +29089,7 @@
   <app loc="71,84">
     <rdgGrp type="lemma" select="#H">
       <lem>saharidralepo</lem>
-      <rdg type="minor" wit="#H">saha<metamark place="above">2</metamark>ridralepo<milestone n="dscn3211 fol 233 lower" unit="folio"/></rdg>
+      <rdg type="minor" wit="#H">saha<metamark place="above">2</metamark>ridralepo<!-- <milestone n="dscn3211 fol 233 lower" unit="folio"/> --></rdg>
     </rdgGrp>
     <rdg wit="#A">pralepo</rdg>
   </app>
@@ -29487,8 +29437,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">adhyardhatoye sumatisrutasya kṣārasya kalpena tu saptakṛtvaḥ| <caesura/> tailaṃ śṛtaṃ tena caturguṇena śvitrāpahaṃ mrakṣaṇam etad agryam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.19" source="alignments/SS.4.9.19.xml"><interp type="normalization">
@@ -29512,8 +29461,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">ghṛtena yuktaṃ prapunāḍabījaṃ kuṣṭhaṃ ca yaṣṭīmadhukaṃ ca piṣṭvā | <caesura/> śvetāya dadyād gṛhakukkuṭāya caturthabhaktāya bubhukṣitāya</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.20" source="alignments/SS.4.9.20.xml"><interp type="normalization">
@@ -29537,8 +29485,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">tasyopasaṃgṛhya ca tat purīṣam utpācitaṃ sarvata eva limpet | <caesura/> abhyantaraṃ māsam imaṃ prayogaṃ prayojayec chvitram atho nihanti</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.21" source="alignments/SS.4.9.21.xml"><interp type="normalization">
@@ -29562,8 +29509,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kṣāre sudagdhe jalagaṇḍaje tu gajasya mūtreṇa bahusrute ca | <caesura/> droṇapramāṇe daśabhāgayuktaṃ dattvā paced bījam avalgujasya</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.22" source="alignments/SS.4.9.22.xml"><interp type="normalization">
@@ -29587,8 +29533,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">etad yadā cikkaṇatām upaiti tadā samastaṃ guṭikā vidadhyāt | <caesura/> śvitraṃ pralimped atha saṃpraghṛṣya tayā vrajed āśu savarṇabhāvam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.23" source="alignments/SS.4.9.23.xml"><interp type="normalization">
@@ -29612,8 +29557,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kaṣāyakalpena subhāvitāṃ tu jalaṃ tvacā cūtaharītakīnām | <caesura/> tāṃ tāmradīpe praṇidhāya dhīmān vartiṃ vaṭakṣīrasubhāvitāṃ tu</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.24" source="alignments/SS.4.9.24.xml"><interp type="normalization">
@@ -29637,8 +29581,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">ādīpya tajjātamasīṃ gṛhītvā tāṃ cāpi pathyāmbhasi bhāvayitvā | <caesura/> sampracchitaṃ tad bahuśaḥ kilāsaṃ tailena siktaṃ kaṭunā prayāti</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.25" source="alignments/SS.4.9.25.xml"><interp type="normalization">
@@ -29662,8 +29605,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">āvalgujaṃ bījam agryaṃ nadījaṃ kākāhvānodumbarī yā ca lākṣā| lauhaṃ cūrṇaṃ māgadhī tārkṣyaśailaṃ tulyāḥ kāryāḥ kṛṣṇavarṇās tilāś ca</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.26" source="alignments/SS.4.9.26.xml"><interp type="normalization">
@@ -29687,8 +29629,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">vartiṃ kṛtvā tāṃ gavāṃ pittapiṣṭāṃ lepaḥ kāryaḥ śvitriṇāṃ śvitrahārī| lepāt pittaṃ śaikhinaṃ śvitrahāri hrīberaṃ vā dagdham etena yuktam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.27" source="alignments/SS.4.9.27.xml"><interp type="normalization">
@@ -29712,8 +29653,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">tutthālakaṭukāvyoṣasiṃhārkahayamārakāḥ| kuṣṭhāvalgujabhallātakṣīriṇīsarṣapāḥ snuhī</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.28" source="alignments/SS.4.9.28.xml"><interp type="normalization">
@@ -29737,8 +29677,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">tilvakāriṣṭapīlūnāṃ patrāṇy āragvadhasya ca | <caesura/> bījaṃ viḍaṅgāśvahantror haridre bṛhatīdvayam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.29" source="alignments/SS.4.9.29.xml"><interp type="normalization">
@@ -29762,8 +29701,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">ābhyāṃ śvitrāṇi yogābhyāṃ lepān naśyanty aśeṣataḥ | <caesura/> vāyasīphalgutiktānāṃ śataṃ dattvā pṛthak pṛthak</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.30" source="alignments/SS.4.9.30.xml"><interp type="normalization">
@@ -29787,8 +29725,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">dve loharajasaḥ prasthe triphalātryāḍhakaṃ tathā | <caesura/> tridroṇe 'pāṃ paced yāvad bhāgau dvāv asanād api</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.31" source="alignments/SS.4.9.31.xml"><interp type="normalization">
@@ -29812,8 +29749,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">śiṣṭau ca vipaced bhūya etaiḥ ślakṣṇaprapeṣitaiḥ | <caesura/> kalkair indrayavabyoṣatvagdārucaturaṅgulaiḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.32" source="alignments/SS.4.9.32.xml"><interp type="normalization">
@@ -29837,8 +29773,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">pārāvatapadīdantībākucīkeśarāhvayaiḥ | <caesura/> kaṇṭakāryā ca tatpakvaṃ ghṛtaṃ kuṣṭhiṣu yojayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.33" source="alignments/SS.4.9.33.xml"><interp type="normalization">
@@ -29862,8 +29797,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">doṣadhātvāśritaṃ pānād abhyaṅgāt tvaggataṃ tathā | <caesura/> apy asādhyaṃ nṛṇāṃ kuṣṭhaṃ nāmnā nīlaṃ niyacchati</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.34" source="alignments/SS.4.9.34.xml"><interp type="normalization">
@@ -29887,8 +29821,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">triphalātvak trikaṭukaṃ surasā madayantikā | <caesura/> vāyasy āragvadhaś caiṣāṃ tulāṃ kuryāt pṛthak pṛthak</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.35" source="alignments/SS.4.9.35.xml"><interp type="normalization">
@@ -29912,8 +29845,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kākamācyarkavaruṇadantīkuṭajacitrakāt | <caesura/> dārvīnidigdhikābhyāṃ tu pṛthag daśapalaṃ tathā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.36" source="alignments/SS.4.9.36.xml"><interp type="normalization">
@@ -29937,8 +29869,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">tridroṇe 'pāṃ paced yāvat ṣaṭprasthaṃ pariśeṣitam | <caesura/> śakṛdrasadadhikṣīramūtrāṇāṃ pṛthag āḍhakam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.37" source="alignments/SS.4.9.37.xml"><interp type="normalization">
@@ -29962,8 +29893,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">tadvad ghṛtasya tatsādhyaṃ bhūnimbavyoṣacitrakaiḥ | <caesura/> karañjaphalanīlikāśyāmāvalgujapīlubhiḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.38" source="alignments/SS.4.9.38.xml"><interp type="normalization">
@@ -29987,8 +29917,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">nīlinīnimbakusumaiḥ siddhaṃ kuṣṭhāpahaṃ ghṛtam | <caesura/> mrakṣaṇād aṅgasāvarṇyaṃ śvitriṇāṃ janayen nṛṇām | <caesura/> bhagandaraṃ kṛmīn arśo mahānīlaṃ niyacchati</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.39" source="alignments/SS.4.9.39.xml"><interp type="normalization">
@@ -30056,7 +29985,7 @@
   <app loc="45,62">
     <rdgGrp type="lemma" select="#H">
       <lem>pallavāvalkalāś ca</lem>
-      <rdg type="minor" wit="#H">pallavā<milestone n="dscn3212 fol 234 (1st half)" unit="folio"/>valkalāś ca</rdg>
+      <rdg type="minor" wit="#H">pallavā<!-- <milestone n="dscn3212 fol 234 (1st half)" unit="folio"/> --> <pb facs="238" ana="dscn3212 fol 234.jpg upper" n="234v: 6"/>valkalāś ca</rdg>
     </rdgGrp>
     <rdg wit="#A">pallavāḥ saumanāś ca</rdg>
   </app>
@@ -30489,7 +30418,7 @@
   <app loc="80,106">
     <rdgGrp type="lemma" select="#H">
       <lem>samānsa|metadurggampalaśaḥ</lem>
-      <rdg type="minor" wit="#H">samānsa<unclear ana="strange dot here">|</unclear>meta<unclear>du</unclear>rg<unclear>ga</unclear>mpala<milestone n="dscn3212 fol 234 (2nd half)" unit="folio"/>śaḥ</rdg>
+      <rdg type="minor" wit="#H">samānsa<unclear ana="strange dot here">|</unclear>meta<unclear>du</unclear>rg<unclear>ga</unclear>mpala<!-- <milestone n="dscn3212 fol 234 (2nd half)" unit="folio"/> --> <pb facs="238" ana="dscn3212 fol 234.jpg lower" n="235r: 6"/>śaḥ</rdg>
     </rdgGrp>
     <rdg wit="#A">vā</rdg>
   </app>
@@ -30910,8 +30839,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">viṣalāṅgalavajrākhyakāsīsālamanaḥśilāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.55cd" source="alignments/SS.4.9.55cd.xml"><interp type="normalization">
@@ -30998,8 +30926,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">etad vajrakam abhyaṅgān nāḍīduṣṭavraṇāpaham | <caesura/> siddhārthakaḥ karañjau dvau dve haridre rasāñjanam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.58" source="alignments/SS.4.9.58.xml"><interp type="normalization">
@@ -31023,8 +30950,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kuṭajaś ca prapunnāḍasaptaparṇau mṛgādanī | <caesura/> lākṣā sarjaraso 'rkaś ca sāsphotāragvadhau snuhī</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.59" source="alignments/SS.4.9.59.xml"><interp type="normalization">
@@ -31048,8 +30974,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">śirīṣas tuvarākhyas tu kuṭajāruṣkarau vacā | <caesura/> kuṣṭhaṃ kṛmighnaṃ mañjiṣṭhā lāṅgalī citrakaṃ tathā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.60" source="alignments/SS.4.9.60.xml"><interp type="normalization">
@@ -31073,8 +30998,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">mālatī kaṭutumbī ca gandhāhvā mūlakaṃ tathā | <caesura/> saindhavaṃ karavīraś ca gṛhadhūmaṃ viṣaṃ tathā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.61" source="alignments/SS.4.9.61.xml"><interp type="normalization">
@@ -31098,8 +31022,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kampillakaṃ sasindūraṃ tejohvātutthakāhvaye | <caesura/> samabhāgāni sarvāṇi kalkapeṣyāṇi kārayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.62" source="alignments/SS.4.9.62.xml"><interp type="normalization">
@@ -31123,8 +31046,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">gomūtraṃ dviguṇaṃ dadyāt tilatailāc caturguṇam/ <caesura/> kārañjaṃ yā mahāvīryaṃ sārṣapaṃ vā mahāguṇam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.63" source="alignments/SS.4.9.63.xml"><interp type="normalization">
@@ -31148,8 +31070,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">abhyaṅgāt sarvakuṣṭhāni gaṇḍamālābhagandarān/ <caesura/> nāḍīduṣṭavraṇān ghorān nāśayen nātra saṃśayaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.9.64" source="alignments/SS.4.9.64.xml"><interp type="normalization">
@@ -31584,8 +31505,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.10.3" source="alignments/SS.4.10.3.xml"><interp type="normalization">
@@ -31719,7 +31639,7 @@
   <app loc="255,308">
     <rdgGrp type="lemma" select="#H">
       <lem>śālasārādikaṣāyaparipītānagvadhādikaṣāyakaparipītam vā</lem>
-      <rdg type="minor" wit="#H">śālasārādikaṣāyaparipītāna<milestone facs="dscn3213fol235_bottom" unit="jpeg"/> <pb facs="239" n="236r"/>gvadhādikaṣāyakaparipītam vā</rdg>
+      <rdg type="minor" wit="#H">śālasārādikaṣāyaparipītāna<!-- <milestone facs="dscn3213fol235_bottom" unit="jpeg"/> --> <pb ana="dscn3213 fol 235.jpg lower" facs="239" n="236r: 1"/>gvadhādikaṣāyakaparipītam vā</rdg>
     </rdgGrp>
     <rdg wit="#A">sālasārādikaṣāyaparipītānām āragvadhādikaṣāyaparipītānāṃ vā gavāśvāśakṛdbhūtānāṃ vā</rdg>
   </app>
@@ -32038,10 +31958,10 @@
   <app loc="53,83">
     <rdgGrp type="lemma" select="#Hpc">
       <lem>cottamaka caṇīyāvrahmīkośavatīs</lem>
-      <rdg type="minor" wit="#Hpc">cotta<milestone facs="dscn3213fol236_top" unit="jpeg"/><pb facs="240" n="236v"/>makacaṇīyāvrahmīkośavatīs</rdg>
+      <rdg type="minor" wit="#Hpc">cotta<!-- <milestone facs="dscn3213fol236_top" unit="jpeg"/> --> <pb facs="239" ana="dscn3213 fol 235.jpg upper" n="236r: 7"/><pb ana="dscn3214 fol 236.jpg upper" facs="240" n="236v: 1"/>makacaṇīyāvrahmīkośavatīs</rdg>
     </rdgGrp>
     <rdg wit="#A">cottamāraṇībrāhmīkośavatīs</rdg>
-    <rdg wit="#Hac">cottamacaṇīyāvrahmīkośavatīs</rdg>
+    <rdg wit="#Hac">cotta<!-- <milestone facs="dscn3213fol236_top" unit="jpeg"/> --> macaṇīyāvrahmīkośavatīs</rdg>
   </app>
   <app loc="99,112">
     <lem>kaṣāyakalke na</lem>
@@ -32535,7 +32455,10 @@
     <rdg wit="#A">paritaḥ</rdg>
   </app>
   <app loc="94,104">
-    <lem wit="#H">khanayitvā</lem>
+    <rdgGrp type="lemma" select="#H">
+      <lem>khanayitvā</lem>
+      <rdg type="minor" wit="#H"><!-- <milestone facs="dscn3215fol237_top.jpg" unit="jpeg"/> --><pb ana="dscn3215 fol 237.jpg upper" facs="241" n="237v: 1"/> khanayitvā</rdg>
+    </rdgGrp>
     <rdg wit="#A">khānayitvā</rdg>
   </app>
   <app loc="130,138">
@@ -32699,7 +32622,7 @@
   <app loc="37,176">
     <rdgGrp type="lemma" select="#H">
       <lem>triphalātrikaṭutrivarṇākāvalgujapharūṣakaphalaviḍaṃgaphalamajjacitrakaharidrādvayatṛvṛddantīndrayavayaṣṭhīmadhukātiviṣārasāñjanapriyaṃgūnāṃ</lem>
-      <rdg type="minor" wit="#H">triphalātrikaṭutrivarṇākāvalgujapharūṣakaphalaviḍaṃgaphalamajjacitrakaharidrādvayatṛvṛddantīndrayava<pb facs="241" n="238r"/>yaṣṭhīmadhukātiviṣārasāñjanapriyaṃgūnāṃ</rdg>
+      <rdg type="minor" wit="#H">triphalātrikaṭutrivarṇākāvalgujapharūṣakaphalaviḍaṃgaphalamajjacitrakaharidrādvayatṛvṛddantīndrayava<pb ana="dscn3215 fol 237.jpg lower" facs="241" n="238r: 1"/>yaṣṭhīmadhukātiviṣārasāñjanapriyaṃgūnāṃ</rdg>
     </rdgGrp>
     <rdg wit="#A">triphalātrikaṭukaparūṣaphalamajjaviḍaṅgaphalasāracitrārkāvalgujaharidrādvayatrivṛddantīdravantīndrayavayaṣṭīmadhukātiviṣārasāñjanapriyaṅgūṇāṃ</rdg>
   </app>
@@ -32931,8 +32854,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.11.3" source="alignments/SS.4.11.3.xml"><interp type="normalization">
@@ -32982,7 +32904,7 @@
   <app loc="156,172">
     <rdgGrp type="lemma" select="#H">
       <lem>paryaṭanaśīlaś ca</lem>
-      <rdg type="minor" wit="#H">paryaṭanaśīlaś ca<pb n="238v" facs="242"/></rdg>
+      <rdg type="minor" wit="#H">paryaṭanaśīlaś ca<pb ana="dscn3216 fol 238.jpg upper" n="238v: 1" facs="242"/></rdg>
     </rdgGrp>
     <rdg wit="#A">parisaraṇaśīlaś ca</rdg>
   </app>
@@ -33664,7 +33586,7 @@
   <app loc="0,14">
     <rdgGrp type="lemma" select="#H">
       <lem> pramehacikitsā</lem>
-      <rdg type="minor" wit="#H">pramehacikitsā<pb n="240v" facs="244"/>¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦</rdg>
+      <rdg type="minor" wit="#H">pramehacikitsā<pb ana="dscn3218 fol 240.jpg upper" n="240v: 1" facs="244"/>¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦</rdg>
     </rdgGrp>
     <rdg wit="#A">iti suśrutasaṃhitāyāṃ cikitsāsthāne pramehacikitsi</rdg>
   </app>
@@ -33717,8 +33639,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.12.3" source="alignments/SS.4.12.3.xml"><interp type="normalization">
@@ -33889,8 +33810,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">bhallātakabilvāmbupippalīmūlodakīryāvarṣābhūpunarnavācitrakaśaṭīsnuhīvaruṇakapuṣkaradantīpathyā daśapalonmitā yavakolakulatthāṃś ca prāsthikān saliladroṇe niṣkvāthya caturbhāgāvaśiṣṭe 'vatārya vacātrivṛtkampillakabhārgīniculaśuṇṭhīgajapippalīviḍaṅgarodhraśirīṣāṇāṃ bhāgair ardhapalikair ghṛtaprasthaṃ vipācayen mehaśvayathukuṣṭhagulmodarārśaḥplīhavidradhipiḍakānāṃ nāśanaṃ nāmnā dhānvantaram</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.12.6" source="alignments/SS.4.12.6.xml"><interp type="normalization">
@@ -34173,7 +34093,7 @@
     <rdgGrp type="lemma" select="#A #Hpc">
       <lem>jāṭharyan na</lem>
       <rdg type="minor" wit="#A">jāṭharyaṃ na</rdg>
-      <rdg type="minor" wit="#Hpc">jāṭha<pb n="241v" facs="245"/>ryan na</rdg>
+      <rdg type="minor" wit="#Hpc">jāṭha<pb ana="dscn3219 fol 241.jpg upper" n="241v: 1" facs="245"/>ryan na</rdg>
     </rdgGrp>
     <rdg wit="#Hac">jāṭharyaṇam</rdg>
   </app>
@@ -34583,8 +34503,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.13.3" source="alignments/SS.4.13.3.xml"><interp type="normalization">
@@ -34937,7 +34856,7 @@
   <app loc="36,55">
     <rdgGrp type="lemma" select="#H">
       <lem>vyayomadhumehākhyam</lem>
-      <rdg type="minor" wit="#H"><caesura/> vyayo<unclear/>madhumehākhya<g ref="#newa-gap-filler"/><milestone facs="dscn3220fol242_top.jpg" unit="jpeg"/> <pb facs="246" next="242v"/>m</rdg>
+      <rdg type="minor" wit="#H"><caesura/> vyayo<unclear/>madhumehākhya<g ref="#newa-gap-filler"/><!-- <milestone facs="dscn3220fol242_top.jpg" unit="jpeg"/> --> <pb ana="dscn3220 fol 242.jpg upper" facs="246" next="242v"/>m</rdg>
     </rdgGrp>
     <rdg wit="#A">topamā</rdg>
   </app>
@@ -34982,8 +34901,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">jīved varṣaśataṃ pūrṇam ajaro 'marasannibhaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.13.13cd" source="alignments/SS.4.13.13cd.xml"><interp type="normalization">
@@ -35059,8 +34977,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">śoṣaṃ śophārśasī gulmaṃ pāṇḍutāṃ viṣamajvaram</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.13.15cd" source="alignments/SS.4.13.15cd.xml"><interp type="normalization">
@@ -35342,8 +35259,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">vīcītaraṅgavikṣepamārutoddhūtapallavāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.13.21cd" source="alignments/SS.4.13.21cd.xml"><interp type="normalization">
@@ -35444,7 +35360,7 @@
   <app loc="24,52">
     <rdgGrp type="lemma" select="#H">
       <lem>paced ādudakakṣayāt || avatārya</lem>
-      <rdg type="minor" wit="#H">paced ādudakakṣayāt || <caesura/> ava<milestone facs="dscn3220fol242_bottom.jpg" unit="jpeg"/><pb facs="246" n="243r"/>tārya</rdg>
+      <rdg type="minor" wit="#H">paced ādudakakṣayāt || <caesura/> ava<!-- <milestone facs="dscn3220fol242_bottom.jpg" unit="jpeg" /> --><pb ana="dscn3220 fol 242.jpg lower" facs="246" n="243r: 1"/>tārya</rdg>
     </rdgGrp>
     <rdg wit="#A">paced ātoyasaṃkṣayāt | <caesura/> avatārya</rdg>
   </app>
@@ -35826,8 +35742,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">mahāvīryas tuvarakaḥ kuṣṭhamehāpahaḥ paraḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.13.35" source="alignments/SS.4.13.35.xml"><interp type="normalization">
@@ -35966,8 +35881,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.14.3" source="alignments/SS.4.14.3.xml"><interp type="normalization">
@@ -36487,7 +36401,7 @@
   <app loc="420,464">
     <rdgGrp type="lemma" select="#H">
       <lem>kāsaśvāsapratiśyāyārocakāvipākodāvarttām̐ś ca</lem>
-      <rdg type="minor" wit="#H">kāsaśvāsapratiśyāyāro<pb n="245v" facs="249"/><lb n="1"/>cakāvipākodāvarttām̐ś ca</rdg>
+      <rdg type="minor" wit="#H">kāsaśvāsapratiśyāyāro<pb ana="dscn3223 fol 245.jpg upper" n="245v: 1" facs="249"/><lb n="1"/>cakāvipākodāvarttām̐ś ca</rdg>
     </rdgGrp>
     <rdg wit="#A">kāsaśvāsakṛmikuṣṭhapratiśyāyārocakāvipākodāvartāṃś ca nāśayati</rdg>
   </app>
@@ -36749,7 +36663,7 @@
   <app loc="136,227">
     <rdgGrp type="lemma" select="#H">
       <lem>plīhāgnisādagulmodāvarttaśvayathupāṇḍurogaśvāsakāsapratiśyāyorddhvavātaviṣamajvarān upahanti</lem>
-      <rdg type="minor" wit="#H">plīhā<pb n="246r" facs="249"/>gnisādagulmodāvarttaśvayathupāṇḍurogaśvāsakāsapratiśyāyorddhvavātaviṣamajvarān upahanti</rdg>
+      <rdg type="minor" wit="#H">plīhā<pb ana="dscn3223 fol 245.jpg lower" n="246r: 1" facs="249"/>gnisādagulmodāvarttaśvayathupāṇḍurogaśvāsakāsapratiśyāyorddhvavātaviṣamajvarān upahanti</rdg>
     </rdgGrp>
     <rdg wit="#A">nāma sarpiḥ plīhāgnisaṅgagulmodarodāvartaśvayathupāṇḍurogakāsaśvāsapratiśyāyordhvavātaviṣamajvarān apahan</rdg>
   </app>
@@ -36955,7 +36869,7 @@
   <app loc="10,23">
     <rdgGrp type="lemma" select="#H">
       <lem>parisrāvini ca</lem>
-      <rdg type="minor" wit="#H">parisrāvini <pb n="246v" facs="250"/><lb n="1"/>ca</rdg>
+      <rdg type="minor" wit="#H">parisrāvini <pb ana="dscn3224 fol 246.jpg upper" n="246v: 1" facs="250"/><lb n="1"/>ca</rdg>
     </rdgGrp>
     <rdg wit="#A">parisrāviṇi ca</rdg>
   </app>
@@ -37162,7 +37076,7 @@
   <app loc="422,429">
     <rdgGrp type="lemma" select="#H">
       <lem>aṣṭamam</lem>
-      <rdg type="minor" wit="#H">a<g ref="#newa-gap-filler"/><pb n="247r" facs="250"/><lb n="1"/>ṣṭamam</rdg>
+      <rdg type="minor" wit="#H">a<g ref="#newa-gap-filler"/><pb ana="dscn3224 fol 246.jpg lower" n="247r: 1" facs="250"/><lb n="1"/>ṣṭamam</rdg>
     </rdgGrp>
     <rdg wit="#A">ṣṭama</rdg>
   </app>
@@ -37371,8 +37285,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.15.3" source="alignments/SS.4.15.3.xml"><interp type="normalization">
@@ -37631,8 +37544,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">muktāḥ paśor vipāśāś ca muktāḥ sūryeṇa raśmayaḥ | <caesura/> muktaḥ sarvabhayād garbha ehy ehi viramāvitaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.15.9" source="alignments/SS.4.15.9.xml"><interp type="normalization">
@@ -37801,7 +37713,7 @@
   <app loc="46,53">
     <rdgGrp type="lemma" select="#H">
       <lem>jananīñ</lem>
-      <rdg type="minor" wit="#H">jana<pb n="247r" facs="251"/>nīñ</rdg>
+      <rdg type="minor" wit="#H">jana<pb ana="dscn3225 fol 247.jpg lower" n="247r: 1" facs="251"/>nīñ</rdg>
     </rdgGrp>
     <rdg wit="#A"/>
   </app>
@@ -37834,8 +37746,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">aviṣahye vikāre tu śreyo garbhasya pātanam | <caesura/> na garbhiṇyā viparyāsas tasmāt prāptaṃ na hāpayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.15.12" source="alignments/SS.4.15.12.xml"><interp type="normalization">
@@ -38219,8 +38130,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">evaṃ nirhṛtaśalyāṃ tu siñced uṣṇena vāriṇā | <caesura/> tato 'bhyaktaśarīrāyā yonau snehaṃ nidhāpayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.15.21" source="alignments/SS.4.15.21.xml"><interp type="normalization">
@@ -38407,8 +38317,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kvāthaṃ caiṣāṃ tathā kalkaṃ cūrṇaṃ vā snehavarjitam | <caesura/> śākatvagghiṅgvativiṣāpāṭhākaṭukarohiṇīḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.15.25" source="alignments/SS.4.15.25.xml"><interp type="normalization">
@@ -39100,8 +39009,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">śatapākaṃ tatas tena tilatailaṃ paced bhiṣak | balātailasya kalkāṃs tu supiṣṭāṃs tatra dāpayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.15.47" source="alignments/SS.4.15.47.xml"><interp type="normalization">
@@ -39212,8 +39120,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.16.3" source="alignments/SS.4.16.3.xml"><interp type="normalization">
@@ -39374,7 +39281,7 @@
   <app loc="72,81">
     <rdgGrp type="lemma" select="#H">
       <lem>buddhimān</lem>
-      <rdg type="minor" wit="#H">vuddhimā<pb n="250r" facs="253"/>n</rdg>
+      <rdg type="minor" wit="#H">vuddhimā<pb ana="dscn3227 fol 249.jpg lower" n="250r: 1" facs="253"/>n</rdg>
     </rdgGrp>
     <rdg wit="#A"/>
   </app>
@@ -39805,8 +39712,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">nāḍyo gambhīrikā yāś ca sadyaś cchinnās tathaiva ca | <caesura/> agnikṣārakṛtāś caiva ye vraṇā dāruṇā api</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.16.22" source="alignments/SS.4.16.22.xml"><interp type="normalization">
@@ -40078,7 +39984,7 @@
   <app loc="28,40">
     <rdgGrp type="lemma" select="#H">
       <lem>snehayojitaṃ</lem>
-      <rdg type="minor" wit="#H">sneha<pb n="251r" facs="254"/>yojitaṃ</rdg>
+      <rdg type="minor" wit="#H">sneha<pb ana="dscn3228 fol 250.jpg lower" n="251r: 1" facs="254"/>yojitaṃ</rdg>
     </rdgGrp>
     <rdg wit="#A">snehasaṃyutam</rdg>
   </app>
@@ -40378,8 +40284,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">trivṛtādigaṇakvāthasiddhaṃ vā 'py upaśāntaye | <caesura/> nopagacched yathāpākaṃ prayateta tathā bhiṣak</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.16.39" source="alignments/SS.4.16.39.xml"><interp type="normalization">
@@ -40431,8 +40336,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">snehasvedopapannānāṃ kuryād raktāvasecana | <caesura/> vidradhyuktāṃ kriyāṃ kuryāt pakve vā 'sthi tu bhedayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.16.41" source="alignments/SS.4.16.41.xml"><interp type="normalization">
@@ -40456,8 +40360,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">niḥśalyam atha vijñāya kartavyaṃ vraṇaśodhanam | <caesura/> dhāvet tiktakaṣāyeṇa tiktaṃ sarpis tathā hitam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.16.42" source="alignments/SS.4.16.42.xml"><interp type="normalization">
@@ -40481,8 +40384,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yadi majjaparisrāvo na nivarteta dehinaḥ | <caesura/> kuryāt saṃśodhanīyāni kaṣāyādīni buddhimān</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.16.43" source="alignments/SS.4.16.43.xml"><interp type="normalization">
@@ -40506,8 +40408,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">priyaṅgudhātakīrodhrakaṭphalaṃ tinisaindhavam | <caesura/> etais tailaṃ vipaktavyaṃ vidradhivraṇaropaṇam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.16.trailer" source="alignments/SS.4.16.trailer.xml"><interp type="normalization">
@@ -40582,8 +40483,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.17.3" source="alignments/SS.4.17.3.xml"><interp type="normalization">
@@ -40658,7 +40558,7 @@
   <app loc="7,54">
     <rdgGrp type="lemma" select="#H">
       <lem>śatāhvāsuradārumustāvārāhikustuṃvurukṛṣṇagandhā</lem>
-      <rdg type="minor" wit="#H">śatāhvāsuradārumustā<pb n="251v" facs="255"/>vārāhikustuṃvurukṛṣṇagandhā</rdg>
+      <rdg type="minor" wit="#H">śatāhvāsuradārumustā<pb ana="dscn3229 fol 251.jpg upper" n="251v: 1" facs="255"/>vārāhikustuṃvurukṛṣṇagandhā</rdg>
     </rdgGrp>
     <rdg wit="#A">śatāhvāsuradārukuṣṭhavārāhikustumburukṛṣṇagandhāḥ</rdg>
   </app>
@@ -42271,8 +42171,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">saṃpacyamānam api taṃ tu vinopanāhaiḥ saṃbhojanena khalu pācayituṃ yateta | <caesura/> śīghraṃ stano hi mṛdumāṃsatayopanaddhaḥ sarvaṃ prakotham upayāty avadīryate ca</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.17.47" source="alignments/SS.4.17.47.xml"><interp type="normalization">
@@ -42383,8 +42282,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.18.3" source="alignments/SS.4.18.3.xml"><interp type="normalization">
@@ -42460,7 +42358,7 @@
   <app loc="50,65">
     <rdgGrp type="lemma" select="#H">
       <lem>vidadhyāt| apīha</lem>
-      <rdg type="minor" wit="#H">vidadhyāt<pb n="254v" facs="258"/>| apīha</rdg>
+      <rdg type="minor" wit="#H">vidadhyāt<pb ana="dscn3232 fol 254.jpg upper" n="254v: 1" facs="258"/>| apīha</rdg>
     </rdgGrp>
     <rdg wit="#A">vidadhyāt| apehi</rdg>
   </app>
@@ -43217,8 +43115,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">ā gulphakarṇāt sumitasya jantos tasyāṣṭabhāgaṃ khuḍakād vibhajya| ghoṇarjuvedhaḥ surarājabaster hitvā+akṣimātraṃ tv apare vadanti</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.18.27" source="alignments/SS.4.18.27.xml"><interp type="normalization">
@@ -43514,7 +43411,7 @@
   <app loc="57,62">
     <rdgGrp type="lemma" select="#H">
       <lem>pacet</lem>
-      <rdg type="minor" wit="#H">pa<pb n="256v" facs="260"/>cet</rdg>
+      <rdg type="minor" wit="#H">pa<pb ana="dscn3234 fol 256.jpg upper" n="256v: 1" facs="260"/>cet</rdg>
     </rdgGrp>
     <rdg wit="#A">pibet</rdg>
   </app>
@@ -44154,7 +44051,7 @@
   <app loc="114,128">
     <rdgGrp type="lemma" select="#Hpc">
       <lem>pāṭhahvayābhiḥ</lem>
-      <rdg type="minor" wit="#Hpc">pāṭha-<!-- insertion not understood --><pb n="257v" facs="261"/>hvayābhiḥ</rdg>
+      <rdg type="minor" wit="#Hpc">pāṭha-<!-- insertion not understood --><pb ana="dscn3235 fol 257.jpg" n="257v: 1" facs="261"/>hvayābhiḥ</rdg>
     </rdgGrp>
     <rdg wit="#A">śukāhvayābhiḥ</rdg>
     <rdg wit="#Hac"><!-- insertion not understood -->hvayābhiḥ</rdg>
@@ -44488,8 +44385,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.19.3" source="alignments/SS.4.19.3.xml"><interp type="normalization">
@@ -45275,7 +45171,7 @@
   <app loc="14,18">
     <rdgGrp type="lemma" select="#K #H">
       <lem>tvak</lem>
-      <rdg type="minor" wit="#K"><!-- aṅguṣṭhamadhye--> <milestone unit="folio" n="112r" facs="112r IMG_0140.JPG"/><pb n="112r" facs="52"/><lb n="1"/>tvak</rdg>
+      <rdg type="minor" wit="#K"><!-- aṅguṣṭhamadhye--> <!-- <milestone unit="folio" n="112r" facs="112r IMG_0140.JPG"/> --><pb ana="112r IMG_0140.JPG" n="112r: 1" facs="52"/><lb n="1"/>tvak</rdg>
     </rdgGrp>
     <rdg wit="#A"/>
   </app>
@@ -45675,7 +45571,7 @@
     <rdgGrp type="lemma" select="#K #H">
       <lem>sālājakarṇṇāśvakarṇṇadhavatvagbhiḥ</lem>
       <rdg type="minor" wit="#K"><caesura/> sālājakarṇṇāśvakarṇṇadhavatvagbhiḥ</rdg>
-      <rdg type="minor" wit="#H"><caesura/> sālājakarṇṇāśva<g ref="#newa-gap-filler"/><pb n="259v" facs="263"/><lb n="1"/>karṇṇadhavatvagbhiḥ</rdg>
+      <rdg type="minor" wit="#H"><caesura/> sālājakarṇṇāśva<g ref="#newa-gap-filler"/><pb ana="dscn3237 fol 259.jpg upper" n="259v: 1" facs="263"/><lb n="1"/>karṇṇadhavatvagbhiḥ</rdg>
     </rdgGrp>
     <rdg wit="#A"><caesura/> sālāśvakarṇājakarṇadhavatvagbhiḥ</rdg>
   </app>
@@ -45749,8 +45645,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">sapatrapāṭhāpattūrair athavā saṃpralepayet| surasāragvadhādyoś ca kvāthābhyāṃ pariṣecayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.19.37" source="alignments/SS.4.19.37.xml"><interp type="normalization">
@@ -46090,7 +45985,7 @@
   <app loc="38,56">
     <rdgGrp type="lemma" select="#K">
       <lem>gojīviḍaṅgamadhuka</lem>
-      <rdg type="minor" wit="#K"><caesura/> gojīviḍaṅgamadhuka<milestone unit="folio" n="112v" facs="112v IMG_0141.JPG"/><pb n="112v" facs="53"/><lb n="1"/><unclear unit="syllable" n="4"/></rdg>
+      <rdg type="minor" wit="#K"><caesura/> gojīviḍaṅgamadhuka<!-- <milestone unit="folio" n="112v" facs="112v IMG_0141.JPG"/> --><pb ana="112v IMG_0141.JPG" n="112v: 1" facs="53"/><lb n="1"/><unclear unit="syllable" n="4"/></rdg>
     </rdgGrp>
     <rdg wit="#A">gojīviḍaṅgayaṣṭībhiḥ sarvagandhaiś ca saṃyutam</rdg>
     <rdg wit="#Kb"><caesura/> gojīviḍaṅgamadhukasarvagandhais samanvita</rdg>
@@ -46162,8 +46057,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">svarjikātutthakāsīsaṃ śaileyaṃ ca rasāñjanam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.19.48ab" source="alignments/SS.4.19.48ab.xml"><interp type="normalization">
@@ -46187,8 +46081,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">upadaṃśaṃ nihanty eṣa vṛkṣam indrāśanir yathā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.19.48cd" source="alignments/SS.4.19.48cd.xml"><interp type="normalization">
@@ -46236,8 +46129,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">manaḥśilāsamaiś cūrṇaṃ vraṇavīsarpanāśanam| gundrāṃ dagdhvā kṛtaṃ bhasma haritālaṃ manaḥśilā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.19.47" source="alignments/SS.4.19.47.xml"><interp type="normalization">
@@ -46261,8 +46153,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">upadaṃśabisarpāṇām etac chāntikaraṃ param| mārkavastriphalā dantī tāmracūrṇam ayorajaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.19.49ab" source="alignments/SS.4.19.49ab.xml"><interp type="normalization">
@@ -46326,8 +46217,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">upadaṃśe viśeṣeṇa śṛṇu bhūyas tridoṣaje</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.19.50" source="alignments/SS.4.19.50.xml"><interp type="normalization">
@@ -46351,8 +46241,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">duṣṭavraṇavidhiṃ kuryāt kuthitaṃ mehanaṃ tyajet| jambvoṣṭhenāgnivarṇena paścāc cheṣaṃ dahed bhiṣak</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.19.51" source="alignments/SS.4.19.51.xml"><interp type="normalization">
@@ -46376,8 +46265,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">samyag dagdhaṃ ca vijñāya madhusarpiḥ prayojayet| śuddhe ca ropaṇaṃ dadyāt kalkaṃ tailaṃ hitaṃ ca yat</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.19.52" source="alignments/SS.4.19.52.xml"><interp type="normalization">
@@ -46766,7 +46654,7 @@
     <rdg wit="#A">bhadradārvelukākhye ca sarveṣu lavaṇeṣu ca</rdg>
     <rdgGrp select="#Kb #H">
       <rdg type="main">bhadradārvelakākṣaś ca sarveṣu lavaṇeṣu ca</rdg>
-      <rdg type="minor" wit="#H">bhadradārvelakākṣaś ca <metamark function="yati">,</metamark> sarvveṣu lavaṇe<pb n="260v" facs="264"/><lb n="1"/>ṣu ca</rdg>
+      <rdg type="minor" wit="#H">bhadradārvelakākṣaś ca <metamark function="yati">,</metamark> sarvveṣu lavaṇe<pb ana="dscn3238 fol 260.jpg upper" n="260v: 1" facs="264"/><lb n="1"/>ṣu ca</rdg>
     </rdgGrp>
   </app>
   <app loc="26,30">
@@ -46878,8 +46766,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kevukākandaniryāsaṃ lavaṇaṃ tv atha pākimam| rasaṃ dattvā+atha pūrvoktaṃ peyam etad bhiṣagjitam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.19.63" source="alignments/SS.4.19.63.xml"><interp type="normalization">
@@ -47348,8 +47235,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.3" source="alignments/SS.4.20.3.xml"><interp type="normalization">
@@ -47669,7 +47555,7 @@
   <app loc="57,87">
     <rdgGrp type="lemma" select="#K #H">
       <lem>sarjarasarasacūrṇṇenāvacūrṇṇya</lem>
-      <rdg type="minor" wit="#H"><unclear reason="faded">sarjjarasarasa</unclear><pb n="261v" facs="265"/><lb n="1"/><g ref="#newa-placeholder-mark"/>cūrṇṇenāvacūrṇṇya</rdg>
+      <rdg type="minor" wit="#H"><unclear reason="faded">sarjjarasarasa</unclear><pb ana="dscn3239 fol 261.jpg upper" n="261v: 1" facs="265"/><lb n="1"/><g ref="#newa-placeholder-mark"/>cūrṇṇenāvacūrṇṇya</rdg>
     </rdgGrp>
     <rdg wit="#A">sarjacūrṇena cūrṇayet</rdg>
     <rdg wit="#Kb">sarjasacūrṇṇenācūrṇṇya</rdg>
@@ -47838,8 +47724,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">pracchānair vā jalaukobhiḥ srāvyā+apakvā vidārikā| ajakarṇaiḥ sapālāśamūlakalkaiḥ pralepayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.15" source="alignments/SS.4.20.15.xml"><interp type="normalization">
@@ -47863,8 +47748,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">pakvāṃ vidārya śastreṇa paṭolapicumardayoḥ| kalkena tilayuktena sarpirmiśreṇa lepayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.16" source="alignments/SS.4.20.16.xml"><interp type="normalization">
@@ -47888,8 +47772,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">vaddhvā ca kṣīravṛkṣasya kaṣāyaiḥ khadirasya ca| vraṇaṃ prakṣālayec chuddhāṃ tatas tāṃ ropayet punaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.17-18" source="alignments/SS.4.20.17-18.xml"><interp type="normalization">
@@ -47977,7 +47860,7 @@
     <rdgGrp type="lemma" select="#K #Kb #H">
       <lem>kaṭukauṣadhasiddhenābhyañjyāt</lem>
       <rdg type="minor" wit="#K #H">kaṭukauṣadhasiddhenābhyaṃjyāt</rdg>
-      <rdg type="minor" wit="#Kb">kaṭu<milestone facs="113_r IMG_0138.JPG" unit="jpeg"/><pb n="113_r" facs="58"/><lb n="1"/>kauṣadhasiddhenābhyañjyāt</rdg>
+      <rdg type="minor" wit="#Kb">kaṭu<!-- <milestone facs="113_r IMG_0138.JPG" unit="jpeg"/> --><pb ana="113_r IMG_0138.JPG" n="113_r: 1" facs="58"/><lb n="1"/>kauṣadhasiddhenābhyañjyāt</rdg>
     </rdgGrp>
     <rdg wit="#A">tailaṃ vā</rdg>
   </app>
@@ -48159,7 +48042,7 @@
     <rdgGrp type="lemma" select="#K #Kb #H">
       <lem>kāsīsarocanāmanaḥśilācūrṇṇaiḥ</lem>
       <rdg type="minor" wit="#K">kāsīsarocanāmanaḥśilā<cb n="2"/>cūrṇṇaiḥ</rdg>
-      <rdg type="minor" wit="#H">kāsīsarocanā<unclear reason="overwriting">ma</unclear>naḥśilācū<g ref="#newa-gap-filler"/><pb n="262r" facs="265"/><lb n="1"/>rṇṇaiḥ</rdg>
+      <rdg type="minor" wit="#H">kāsīsarocanā<unclear reason="overwriting">ma</unclear>naḥśilācū<g ref="#newa-gap-filler"/><pb ana="dscn3239 fol 261.jpg lower" n="262r: 1" facs="265"/><lb n="1"/>rṇṇaiḥ</rdg>
     </rdgGrp>
     <rdg wit="#A">kāsīsarocanaśilācūrṇair vā</rdg>
   </app>
@@ -48362,7 +48245,7 @@
     <rdg wit="#A">tailam abhyañjane śastam indraluptāpahaṃ param| arūṃṣikāṃ hṛte rakte secayen nim</rdg>
     <rdgGrp select="#K #H">
       <rdg type="main">arūṣikā tu jalaukobhiḥ śoṇitam</rdg>
-      <rdg type="minor" wit="#K"><unclear reason="faded">arūṣikā tu jalaukobhiḥ</unclear> <milestone unit="folio" n="113v" facs="113v IMG_0083.JPG"/><pb n="113v" facs="57"/><lb n="1"/>śoṇitam</rdg>
+      <rdg type="minor" wit="#K"><unclear reason="faded">arūṣikā tu jalaukobhiḥ</unclear> <!-- <milestone unit="folio" n="113v" facs="113v IMG_0083.JPG"/> --><pb ana="113v IMG_0083.JPG" n="113v: 1" facs="57"/><lb n="1"/>śoṇitam</rdg>
     </rdgGrp>
     <rdg wit="#Kb">a<unclear reason="faded">rūṃ</unclear>ṣikā tu jalūkābhiḥ śoṇitam</rdg>
   </app>
@@ -48572,8 +48455,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">pittaśleṣmavisarpoktā kriyā vā saṃpraśasyate</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.32cd-33ab" source="alignments/SS.4.20.32cd-33ab.xml"><interp type="normalization">
@@ -48646,7 +48528,7 @@
   <app loc="20,32">
     <rdgGrp type="lemma" select="#K #H">
       <lem>yathābhyāśaṃ</lem>
-      <rdg type="minor" wit="#H">ya<pb n="262v" facs="266"/><lb n="1"/>thābhyāsaṃ</rdg>
+      <rdg type="minor" wit="#H">ya<pb ana="dscn3240 fol 262.jpg upper" n="262v: 1" facs="266"/><lb n="1"/>thābhyāsaṃ</rdg>
     </rdgGrp>
     <rdg wit="#A">syate</rdg>
   </app>
@@ -48864,8 +48746,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kustumburuvacālodhrakuṣṭhair vā lepanaṃ hitam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.38.add" source="alignments/SS.4.20.38.add.xml"><interp type="normalization">
@@ -49188,7 +49069,7 @@
   <app loc="67,81">
     <rdgGrp type="lemma" select="#K #H">
       <lem>sarpiṣābhyajya</lem>
-      <rdg type="minor" wit="#H">sarppiṣā<pb n="263r" facs="266"/><lb n="1"/>bhyajya</rdg>
+      <rdg type="minor" wit="#H">sarppiṣā<pb ana="dscn3240 fol 262.jpg lower" n="263r: 1" facs="266"/><lb n="1"/>bhyajya</rdg>
     </rdgGrp>
     <rdg wit="#A">ghṛtābhya</rdg>
   </app>
@@ -49501,7 +49382,7 @@
   <app loc="48,57">
     <rdgGrp type="lemma" select="#K #H">
       <lem>saṃśodhya</lem>
-      <rdg type="minor" wit="#K"><handShift/>saṃśodhya</rdg>
+      <rdg type="minor" wit="#K"><!-- <milestone unit="folio" n="114r" facs="114r IMG_0078.JPG"/> --><pb ana="114r IMG_0078.JPG" n="114r: 1" facs="60"/><lb n="1"/><handShift/>saṃśodhya</rdg>
     </rdgGrp>
     <rdg wit="#A">pra</rdg>
   </app>
@@ -49531,8 +49412,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">tatra saṃśodhanaṃ kṛtvā śoṇitaṃ mokṣayed bhiṣak| kulatthikāyā mūlaiś ca guḍūcyā lavaṇena ca</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.51" source="alignments/SS.4.20.51.xml"><interp type="normalization">
@@ -49556,8 +49436,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">ārevatasya mūlaiś ca dantīmūlais tathaiva ca| śyāmāmūlaiḥ sapalalaiḥ śaktumiśraiḥ pralepayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.52" source="alignments/SS.4.20.52.xml"><interp type="normalization">
@@ -49581,8 +49460,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">susnigdhaiś ca sukhoṣṇaiś ca bhiṣak tam upanāhayet| pakvaṃ vā tad vijānīyād gatīḥ sarvā yathākramam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.53" source="alignments/SS.4.20.53.xml"><interp type="normalization">
@@ -49606,8 +49484,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">abhijñāya tataś chittvā pradahen matimān bhiṣak| saṃśodhya duṣṭamāṃsāni kṣāreṇa pratisārayet</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.54" source="alignments/SS.4.20.54.xml"><interp type="normalization">
@@ -49631,8 +49508,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">vraṇaṃ viśuddhaṃ vijñāya ropayen matimān bhiṣak| sumanā granthayaś caiva bhallātakamanaḥśile</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.55" source="alignments/SS.4.20.55.xml"><interp type="normalization">
@@ -49656,8 +49532,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">kālānusārī sūkṣmailā candanāguruṇī tathā| etaiḥ siddhaṃ nimbatailaṃ valmīke ropaṇaṃ hitam</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.56" source="alignments/SS.4.20.56.xml"><interp type="normalization">
@@ -49681,8 +49556,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#A">pāṇipādopariṣṭāt tu chidrair bahubhir āvṛtam| valmīkaṃ yat saśophaṃ syād varjyaṃ tat tu vijānatā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.57-58ab" source="alignments/SS.4.20.57-58ab.xml"><interp type="normalization">
@@ -50123,8 +49997,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#H">pramehaḥ piṭakā<g ref="#newa-gap-filler"/> caiva madhumehas tathaiva ca | <caesura/> udaraṃ mūḍhagarbbhañ ca <metamark function="yati">,</metamark> vidradhiñ ca mahāmayaṃ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.63.add2" source="alignments/SS.4.20.63.add2.xml"><interp type="normalization">
@@ -50148,8 +50021,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#H">vaisarppanāḍīstana<g ref="#newa-gap-filler"/>rōgam <caesura/> ugragranthyāpacī cārbbudaduṣṭarogaṃ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.4.20.63.add3" source="alignments/SS.4.20.63.add3.xml"><interp type="normalization">
@@ -50173,8 +50045,7 @@
 </interp>
 <listApp>
   <app loc="0,0">
-    <lem>
-    </lem>
+    <lem/>
     <rdg wit="#Hac">vṛddhypadaṃśaṃ sahapāda rogaṃ <caesura/> kṣudrāmayena dvidaśo bhaveta</rdg>
     <rdg wit="#Hpc">vṛddhypadaṃśaṃ ślīpadaṃ ca rogaṃ <caesura/> kṣudrāmayena dvidaśo bhaveta</rdg>
   </app>
