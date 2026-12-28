@@ -3173,8 +3173,8 @@
 
                     <lg xml:id="SS.1.14.30">
                         <l> atyuṣṇātisvinnātividdheṣv ajñasrāvitam atipravarttate | tad atipravṛttaṃ
-                            śirobhitāpam āndhyatimiraprādurbhāvan cānukṣayākṣepakampapakṣāghātam
-                            ekāṅgavikāraṃ hikkākāsaṃ śvāsaṃ pāṇḍurogaṃ maraṇaṃ vāśu karoti |</l>
+                            śirobhitāpam āndhyatimiraprādurbhāvan dhātukṣayākṣepakaṃ<anchor xml:id="SS.1.14.30-n1"/> pakṣāghātam
+                            ekāṅgavikāraṃ hikkāṃ kāsaṃ śvāsaṃ pāṇḍurogaṃ maraṇaṃ vāśu karoti |</l>
                         <trailer xml:lang="en">[cf. 1938 ed. 1.14.30]</trailer>
                     </lg>
 
@@ -3213,7 +3213,7 @@
                         <l> atha khalv apravarttamāne | elāśītaśivaḥ
                             kuṣṭhatagarapāṭhābhadradāruviḍaṃgacitrakatrikaṭukāgāradhūmaharidrārkkāṃkuranaktamālaphalair
                             yathālābhaṃ tribhiś caturbhiḥ | samastair vā lavaṇapragāḍhair
-                            vraṇamukham avagharṣayed evaṃ sādhu vahati ||</l>
+                            vraṇamukham avagharṣayed evaṃ sādhu vahati<anchor xml:id="SS.1.14.35-n1"/> ||</l>
                         <trailer xml:lang="en">[cf. 1938 ed. 1.14.35]</trailer>
                     </lg>
 
@@ -7669,6 +7669,22 @@
     <standOff corresp="#SS.1.14.14" type="Notes">
         <note xml:lang="en" target="#SS.1.14.14-n1">The reading of H here resembles the
             vulgate.</note>
+    </standOff>
+    <standOff corresp="#SS.1.14.30" type="Notes">
+        <note xml:lang="en" target="#SS.1.14.30-n1">We read <foreign>-ākṣepakaṃ</foreign>
+            with H. The genitive <foreign>-ākṣepakasya</foreign> of K and N does not
+            construe. All the witnesses have <foreign>dhātukṣaya-</foreign>, "wasting of the
+            bodily tissues", which SS.1.14.37 also connects with loss of blood. Cf.
+            <foreign>dhātukṣayākṣepakādīn</foreign> in the same context at
+            <emph>Aṣṭāṅgasaṅgraha</emph> Sū.36.19.</note>
+    </standOff>
+    <standOff corresp="#SS.1.14.35" type="Emendation">
+        <note xml:lang="en" target="#SS.1.14.35-n1">We emend <foreign>bhavati</foreign> (K,
+            H) to <foreign>vahati</foreign>, "flows". N has <foreign>vadati</foreign>, where
+            <foreign>vada</foreign> is written over an erasure. The parallel passage at
+            <emph>Aṣṭāṅgasaṅgraha</emph> Sū.36.15 has <foreign>evaṃ sādhu vahati</foreign>,
+            also after a salty powder is applied to make blood flow. The vulgate has
+            <foreign>samyak pravartate</foreign>.</note>
     </standOff>
     <standOff corresp="#SS.1.16.3" type="Notes">
         <note xml:lang="en" target="#SS.1.16.3-n1">The compound
