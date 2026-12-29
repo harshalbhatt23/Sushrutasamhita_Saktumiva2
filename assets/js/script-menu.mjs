@@ -11,11 +11,11 @@
  * because the apparatus (lib/js/apparatus.mjs) looks at it too.
  */
 import { Sanscript } from '../../lib/js/sanscript.mjs';
+import { to } from '../../lib/js/transliterate.mjs';
 
 // ISO 15924 code, name in the menu, the letter a. The library also knows
-// Kannada, Burmese and Tibetan, but its Sanskrit in these has mistakes:
-// dīrgha comes out with a Roman r in Kannada, and conjuncts such as ṣṇ
-// (Burmese) and ddh (Tibetan) are not joined.
+// Burmese and Tibetan, but in its Sanskrit conjuncts such as ṣṇ (Burmese)
+// and ddh (Tibetan) are not joined.
 const SCRIPTS = [
     ['Latn', 'Roman', 'a'],
     ['Deva', 'Devanagari', 'अ'],
@@ -26,10 +26,19 @@ const SCRIPTS = [
     ['Gran', 'Grantha', '𑌅'],
     ['Mlym', 'Malayalam', 'അ'],
     ['Telu', 'Telugu', 'అ'],
+    ['Knda', 'Kannada', 'ಅ'],
     ['Sinh', 'Sinhala', 'අ']
 ];
 
+// The library has fonts for the other scripts, but none for Kannada.
 const CSS = `
+@font-face {
+    font-family: 'Noto Serif Kannada';
+    src: url('${new URL('../fonts/NotoSerifKannada.woff2', import.meta.url)}') format('woff2');
+    font-weight: 100 900;
+    unicode-range: U+200C-200D, U+0C80-0CFF, U+25CC;
+}
+[lang^="sa-Knda"] { font-family: Brill, 'Noto Serif Kannada', PedanticDevanagari, serif; }
 #transbutton { display: none !important; }
 #scriptmenu {
     position: relative;
@@ -60,11 +69,11 @@ const CSS = `
     font-size: 1rem;
 }`;
 
-// Two adjustments to the library's letter tables, on these pages only.
-const adjustTables = () => {
+// Adjustments to the library's conversion, on these pages only.
+const adjustLibrary = () => {
     // Sanskrit e and o are long. For these scripts, which also have a short
     // e and o, the library would write the short ones.
-    for(const name of ['malayalam', 'telugu', 'sinhala']) {
+    for(const name of ['malayalam', 'telugu', 'kannada', 'sinhala']) {
         const { vowels, vowel_marks: marks } = Sanscript.schemes[name];
         // order: a ā i ī u ū ṛ ṝ l̥ l̥̄ e ē ai o ō au; there is no mark for a
         for(const short of [10, 13]) {
@@ -76,6 +85,9 @@ const adjustTables = () => {
     const { vowels, consonants } = Sanscript.schemes.nandinagari;
     vowels[4] = '\u{119A4}';
     consonants[4] = '\u{119B2}';
+    // The library's Kannada function turns r before a consonant into ṙ,
+    // which then stays as it is, in Roman. This is the same without that.
+    to.Knda = txt => Sanscript.t(to.smush(txt), 'iast', 'kannada');
 };
 
 const init = () => {
@@ -86,7 +98,7 @@ const init = () => {
     // the library shows its button only if there is something to convert
     if(!target || !button || button.style.display !== 'block') return;
 
-    adjustTables();
+    adjustLibrary();
 
     const show = script => {
         // back to Roman first
