@@ -5747,16 +5747,23 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="0,18">
-    <lem wit="#K #H"> divodāsakṣitipatis</lem>
-    <rdg wit="#A">dhanvantariḥ kāśipatis</rdg>
+  <app loc="0,8">
+    <lem wit="#K #H" subtype="prefix"> divodāsa</lem>
+    <rdg wit="#A">dhanvantariḥ</rdg>
   </app>
-  <app loc="40,80">
-    <lem>suśrutapramukhāñ chiṣyāñ śaśāsāhataśāsanaḥ</lem>
-    <rdg wit="#A"><caesura/> suśrutaprabhṛtīñ chiṣyāñ chaśāsāhataśāsanaḥ</rdg>
-    <rdg wit="#K"><caesura/> <unclear extent="7" reason="torn" unit="char">suśru</unclear>tapramu<unclear> khāñ</unclear> chiṣyāṃ śaśāsāhataśāsanaḥ</rdg>
-    <rdg wit="#Hac"><caesura/> suśrutapramukhāñ chiṣyān śaśāsāhata sātanaḥ</rdg>
-    <rdg wit="#Hpc"><caesura/> suśrutapramukhāñ chiṣyān śaśāsāhata śāsanaḥ</rdg>
+  <app loc="8,18">
+    <lem wit="#K #H" subtype="suffix">kṣitipatis</lem>
+    <rdg wit="#A">kāśipatis</rdg>
+  </app>
+  <app loc="47,73">
+    <lem subtype="infix">pramukhāñ chiṣyāñ śaśāsāhata</lem>
+    <rdg wit="#A">prabhṛtīñ chiṣyāñ chaśāsāhata</rdg>
+    <rdg wit="#K">pramu<unclear>khāñ</unclear> chiṣyāṃ śaśāsāhata</rdg>
+    <rdg wit="#H">pramukhāñ chiṣyān śaśāsāhata</rdg>
+  </app>
+  <app loc="73,80">
+    <lem wit="#A #K #Hpc" subtype="suffix">śāsanaḥ</lem>
+    <rdg wit="#Hac">sātanaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.4" source="alignments/SS.5.1.4.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -5808,6 +5815,7 @@
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.5cd" source="alignments/SS.5.1.5cd.xml"><interp type="normalization">
   <desc type="tagfilters">
+    <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">pc</tag>
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">head</tag>
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">label</tag>
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">note</tag>
@@ -6044,13 +6052,16 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="20,31">
-    <rdgGrp type="lemma" select="#A">
-      <lem>śucibhāṇḍam</lem>
-      <rdg type="minor" wit="#A">śucibhāṇḍaṃ</rdg>
+  <app loc="20,24">
+    <lem wit="#A #K" subtype="prefix">śuci</lem>
+    <rdg wit="#H">sūci</rdg>
+  </app>
+  <app loc="24,31">
+    <rdgGrp type="lemma" select="#A #H">
+      <lem subtype="suffix">bhāṇḍam</lem>
+      <rdg type="minor" wit="#A">bhāṇḍaṃ</rdg>
     </rdgGrp>
-    <rdg wit="#K">śucibhāṇḍāṃ</rdg>
-    <rdg wit="#H">sūcibhāṇḍam</rdg>
+    <rdg wit="#K">bhāṇḍāṃ</rdg>
   </app>
   <app loc="31,42">
     <lem wit="#K #H">mahac chuciḥ</lem>
@@ -6216,15 +6227,22 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="0,18">
-    <lem wit="#H"> mahānasikavoḍhāraḥ</lem>
-    <rdg wit="#A">māhānasikavoḍhāraḥ</rdg>
-    <rdg wit="#K">mahānasikavoḍhḍhāraḥ</rdg>
+  <app loc="0,10">
+    <lem wit="#K #H" subtype="prefix"> mahānasika</lem>
+    <rdg wit="#A">māhānasika</rdg>
   </app>
-  <app loc="18,36">
-    <lem wit="#K">saupodanikapūpikāḥ</lem>
-    <rdg wit="#A">saupaudanikapaupikāḥ</rdg>
-    <rdg wit="#H">sūpodanikapūpikāḥ</rdg>
+  <app loc="10,18">
+    <lem wit="#A #H" subtype="suffix">voḍhāraḥ</lem>
+    <rdg wit="#K">voḍhḍhāraḥ</rdg>
+  </app>
+  <app loc="18,29">
+    <lem wit="#K" subtype="prefix">saupodanika</lem>
+    <rdg wit="#A">saupaudanika</rdg>
+    <rdg wit="#H">sūpodanika</rdg>
+  </app>
+  <app loc="29,36">
+    <lem wit="#K #H" subtype="suffix">pūpikāḥ</lem>
+    <rdg wit="#A">paupikāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.18" source="alignments/SS.5.1.18.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -6309,15 +6327,11 @@
     </rdgGrp>
     <rdg wit="#A">mūḍhavat | <caesura/> sphoṭayaty aṅgulīr bhūmim</rdg>
   </app>
-  <app loc="47,61">
-    <lem wit="#K #H">akasmād aṅgulīḥ</lem>
-    <rdg wit="#A">akasmā</rdg>
-  </app>
-  <app loc="61,83">
-    <lem>sphoṭayed vilikhed mahīm</lem>
-    <rdg wit="#A">d vilikhed dhaset</rdg>
-    <rdg wit="#K">sphoṭāyed vi<unclear extent="1" reason="smudged" unit="char">li</unclear>khed mahīṃ</rdg>
-    <rdg wit="#H">sphoṭayed vilikhen mahīṃ</rdg>
+  <app loc="47,83">
+    <lem>akasmād aṅgulīḥ sphoṭayed vilikhed mahīm</lem>
+    <rdg wit="#A">akasmād vilikhed dhaset</rdg>
+    <rdg wit="#K">akasmād aṅgulīḥ sphoṭāyed vi<unclear extent="1" reason="smudged" unit="char">li</unclear>khed mahīṃ</rdg>
+    <rdg wit="#H">akasmād aṅgulīḥ sphoṭayed vilikhen mahīṃ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.21" source="alignments/SS.5.1.21.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -6635,13 +6649,16 @@
     <lem wit="#K #H">mriyate</lem>
     <rdg wit="#A">mriyante</rdg>
   </app>
-  <app loc="30,41">
-    <rdgGrp type="lemma" select="#K #Hpc">
-      <lem>jīvajīvakaḥ</lem>
-      <rdg type="minor" wit="#Hpc">jīvajī<lb n="5"/>vakaḥ</rdg>
+  <app loc="30,34">
+    <lem wit="#A #K #Hpc" subtype="prefix">jīva</lem>
+    <rdg wit="#Hac">jīvajīva</rdg>
+  </app>
+  <app loc="34,41">
+    <rdgGrp type="lemma" select="#K #H">
+      <lem subtype="suffix">jīvakaḥ</lem>
+      <rdg type="minor" wit="#H">jī<lb n="5"/>vakaḥ</rdg>
     </rdgGrp>
-    <rdg wit="#A">jīvajīvakāḥ</rdg>
-    <rdg wit="#Hac">jīvajīvajīvakaḥ</rdg>
+    <rdg wit="#A">jīvakāḥ</rdg>
   </app>
   <app loc="63,72">
     <rdgGrp type="lemma" select="#K">
@@ -6895,9 +6912,9 @@ Can't find file for NE-Bikaner_RORI_5157.
   </desc>
 </interp>
 <listApp>
-  <app loc="4,18">
-    <lem wit="#K #H">candanalepaś ca</lem>
-    <rdg wit="#A">candanalepas tu</rdg>
+  <app loc="16,18">
+    <lem wit="#K #H">ca</lem>
+    <rdg wit="#A">tu</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.37" source="alignments/SS.5.1.37.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -6924,9 +6941,9 @@ Can't find file for NE-Bikaner_RORI_5157.
     </rdgGrp>
     <rdg wit="#A"><caesura/> atra</rdg>
   </app>
-  <app loc="52,76">
-    <lem wit="#K #H">śyāmendragopasomotpalāni</lem>
-    <rdg wit="#A">śyāmendragopāsomotpalāni</rdg>
+  <app loc="61,65">
+    <lem wit="#K #H" subtype="infix">gopa</lem>
+    <rdg wit="#A">gopā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.38" source="alignments/SS.5.1.38.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -6966,12 +6983,16 @@ Can't find file for NE-Bikaner_RORI_5157.
     </rdgGrp>
     <rdg wit="#A">vate | <caesura/> aṣṭhīlāvat tato jihvā</rdg>
   </app>
-  <app loc="65,82">
+  <app loc="65,76">
     <rdgGrp type="lemma" select="#K #H">
-      <lem>jāyate 'rasavedanī</lem>
-      <rdg type="minor" wit="#K #H">jāyate rasavedanī</rdg>
+      <lem subtype="prefix">jāyate 'rasa</lem>
+      <rdg type="minor" wit="#K #H">jāyate rasa</rdg>
     </rdgGrp>
-    <rdg wit="#A">bhavaty arasavedinī</rdg>
+    <rdg wit="#A">bhavaty arasa</rdg>
+  </app>
+  <app loc="76,82">
+    <lem wit="#K #H" subtype="suffix">vedanī</lem>
+    <rdg wit="#A">vedinī</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.39" source="alignments/SS.5.1.39.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -6991,24 +7012,17 @@ Can't find file for NE-Bikaner_RORI_5157.
   </desc>
 </interp>
 <listApp>
-  <app loc="24,29">
-    <lem wit="#K #H">cāsya</lem>
-    <rdg wit="#A">cāsyā</rdg>
-  </app>
-  <app loc="29,39">
-    <lem wit="#K #H">prasicyate</lem>
-    <rdg wit="#A">t prasicyate</rdg>
+  <app loc="24,32">
+    <lem wit="#K #H" subtype="prefix">cāsya pra</lem>
+    <rdg wit="#A">cāsyāt pra</rdg>
   </app>
   <app loc="60,65">
     <lem wit="#A #K #Hpc">yac ca</lem>
     <rdg wit="#Hac">yac cā</rdg>
   </app>
-  <app loc="65,83">
-    <rdgGrp type="lemma" select="#K #H">
-      <lem>syād dantakāṣṭhikam</lem>
-      <rdg type="minor" wit="#K #H">syād dantakāṣṭhikaṃ</rdg>
-    </rdgGrp>
-    <rdg wit="#A">syād dāntakāṣṭhikam</rdg>
+  <app loc="65,74">
+    <lem wit="#K #H" subtype="prefix">syād danta</lem>
+    <rdg wit="#A">syād dānta</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.40" source="alignments/SS.5.1.40.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7057,7 +7071,7 @@ Can't find file for NE-Bikaner_RORI_5157.
       <rdg type="minor" wit="#K">kuryād āmāśayaṃ<cb n="1"/></rdg>
       <rdg type="minor" wit="#Hac">kuryād āmāsayaṅ</rdg>
     </rdgGrp>
-    <rdg wit="#Hpc">dravadravye śaye gataṃ |3kuryād āmāsayaṅ</rdg>
+    <rdg wit="#Hpc">dravadravye śaye gataṃ<metamark> |3</metamark> kuryād āmāsayaṅ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.41" source="alignments/SS.5.1.41.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7145,13 +7159,9 @@ Can't find file for NE-Bikaner_RORI_5157.
     <lem wit="#K #H">peyo</lem>
     <rdg wit="#A">peyo vā</rdg>
   </app>
-  <app loc="67,81">
-    <rdgGrp type="lemma" select="#K #H">
-      <lem>madhusamāyutaḥ</lem>
-      <rdg type="minor" wit="#K">madhu<cb n="1"/>samāyutaḥ</rdg>
-      <rdg type="minor" wit="#H">ma<cb/>dhusamāyutaḥ</rdg>
-    </rdgGrp>
-    <rdg wit="#A">madhusaṃyutaḥ</rdg>
+  <app loc="72,81">
+    <lem wit="#K #H" subtype="suffix">samāyutaḥ</lem>
+    <rdg wit="#A">saṃyutaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.44" source="alignments/SS.5.1.44.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7219,9 +7229,9 @@ Can't find file for NE-Bikaner_RORI_5157.
   </desc>
 </interp>
 <listApp>
-  <app loc="0,18">
-    <lem wit="#A #H"> śākasūpānnamāṃsāni</lem>
-    <rdg wit="#K">śākasūpāṃṇamāṃsāni</rdg>
+  <app loc="4,11">
+    <lem wit="#A #H" subtype="infix">sūpānna</lem>
+    <rdg wit="#K">sūpāṃṇa</rdg>
   </app>
   <app loc="43,56">
     <lem wit="#A #H">paryuṣitānīva</lem>
@@ -7285,13 +7295,16 @@ Can't find file for NE-Bikaner_RORI_5157.
     </rdgGrp>
     <rdg wit="#A">viśīryate</rdg>
   </app>
-  <app loc="40,62">
-    <rdgGrp type="lemma" select="#K">
-      <lem>jihvādantauṣṭhamāṃseṣu</lem>
-      <rdg type="minor" wit="#K"><caesura/> jihvādantauṣṭhamāṃ<unclear extent="2" reason="torn" unit="char">seṣu</unclear></rdg>
+  <app loc="45,55">
+    <lem wit="#A #K" subtype="infix">dantauṣṭha</lem>
+    <rdg wit="#H">dantoṣṭha</rdg>
+  </app>
+  <app loc="55,62">
+    <rdgGrp type="lemma" select="#K #H">
+      <lem subtype="suffix">māṃseṣu</lem>
+      <rdg type="minor" wit="#K">māṃ<unclear extent="2" reason="torn" unit="char">seṣu</unclear></rdg>
     </rdgGrp>
-    <rdg wit="#A"><caesura/> jihvādantauṣṭhamāṃsānāṃ</rdg>
-    <rdg wit="#H"><caesura/> jihvādantoṣṭhamāṃseṣu</rdg>
+    <rdg wit="#A">māṃsānāṃ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.49" source="alignments/SS.5.1.49.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7311,13 +7324,13 @@ Can't find file for NE-Bikaner_RORI_5157.
   </desc>
 </interp>
 <listApp>
-  <app loc="7,42">
+  <app loc="19,42">
     <rdgGrp type="lemma" select="#H">
-      <lem>dhātakīpuṣpajambvāmrāsthiharītakaiḥ</lem>
-      <rdg type="minor" wit="#H">dhātakīpuṣpajamvvāmrāsthiharītakaiḥ</rdg>
+      <lem subtype="suffix">jambvāmrāsthiharītakaiḥ</lem>
+      <rdg type="minor" wit="#H">jamvvāmrāsthiharītakaiḥ</rdg>
     </rdgGrp>
-    <rdg wit="#A">dhātakīpuṣpapathyājambūphalāsthibhiḥ</rdg>
-    <rdg wit="#K">dhātakīpuṣpajamvvāmrāsthiharīkakaiḥ</rdg>
+    <rdg wit="#A">pathyājambūphalāsthibhiḥ</rdg>
+    <rdg wit="#K">jamvvāmrāsthiharīkakaiḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.50" source="alignments/SS.5.1.50.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7374,12 +7387,12 @@ Can't find file for NE-Bikaner_RORI_5157.
   </desc>
 </interp>
 <listApp>
-  <app loc="20,49">
+  <app loc="25,49">
     <rdgGrp type="lemma" select="#K">
-      <lem>dantakāṣṭhavad ādiśet | picchalo</lem>
-      <rdg type="minor" wit="#K">dantakāṣṭhavad ādiśet | <caesura/> picchalo</rdg>
+      <lem subtype="suffix">kāṣṭhavad ādiśet | picchalo</lem>
+      <rdg type="minor" wit="#K">kāṣṭhavad ādiśet | <caesura/> picchalo</rdg>
     </rdgGrp>
-    <rdg wit="#A #H">dantakāṣṭhavad ādiśet | <caesura/> picchilo</rdg>
+    <rdg wit="#A #H">kāṣṭhavad ādiśet | <caesura/> picchilo</rdg>
   </app>
   <app loc="49,63">
     <rdgGrp type="lemma" select="#K #H">
@@ -7414,10 +7427,14 @@ Can't find file for NE-Bikaner_RORI_5157.
   </desc>
 </interp>
 <listApp>
-  <app loc="0,21">
-    <lem wit="#K"> sphoṭājanmarujāsrāvas</lem>
-    <rdg wit="#A">sphoṭajanmarujāsrāva</rdg>
-    <rdg wit="#H">sphoṭājanmarujāsrāvās</rdg>
+  <app loc="0,11">
+    <lem wit="#K #H" subtype="prefix"> sphoṭājanma</lem>
+    <rdg wit="#A">sphoṭajanma</rdg>
+  </app>
+  <app loc="11,21">
+    <lem wit="#K" subtype="suffix">rujāsrāvas</lem>
+    <rdg wit="#A">rujāsrāva</rdg>
+    <rdg wit="#H">rujāsrāvās</rdg>
   </app>
   <app loc="30,35">
     <lem wit="#A #H">sveda</lem>
@@ -7485,13 +7502,13 @@ Can't find file for NE-Bikaner_RORI_5157.
     <lem wit="#K #H">tathā</lem>
     <rdg wit="#A">tvacam</rdg>
   </app>
-  <app loc="40,62">
+  <app loc="52,62">
     <rdgGrp type="lemma" select="#K #H">
-      <lem>kapittharasapatrābhyāṃ</lem>
-      <rdg type="minor" wit="#K"><caesura/> kapittharasapa<lb n="3"/>trābhyāṃ</rdg>
-      <rdg type="minor" wit="#H"><caesura/> kapittharasapatrābhyām</rdg>
+      <lem subtype="suffix">patrābhyāṃ</lem>
+      <rdg type="minor" wit="#K">pa<lb n="3"/>trābhyāṃ</rdg>
+      <rdg type="minor" wit="#H">patrābhyām</rdg>
     </rdgGrp>
-    <rdg wit="#A"><caesura/> kapittharasamūtrābhyāṃ</rdg>
+    <rdg wit="#A">mūtrābhyāṃ</rdg>
   </app>
   <app loc="62,67">
     <lem wit="#A #H">pānam</lem>
@@ -7528,13 +7545,9 @@ Can't find file for NE-Bikaner_RORI_5157.
     <lem wit="#K #H">sānulepane</lem>
     <rdg wit="#A">cānulepane</rdg>
   </app>
-  <app loc="33,53">
-    <rdgGrp type="lemma" select="#A #K">
-      <lem>śayyāvastratanutreṣu</lem>
-      <rdg type="minor" wit="#A"><caesura/> śayyāvastratanutreṣu</rdg>
-      <rdg type="minor" wit="#K"><caesura/> śayyā<cb n="1"/>vastratanutreṣu</rdg>
-    </rdgGrp>
-    <rdg wit="#H"><caesura/> śayyāvastra<!-- The scribal foliation of the images on dscn 3303 fol 325.jpg and dscn3304 fol 326.jpg are not in sequence. So I have transcribed here from dscn 3304 fol 326.jpg upper (scribal folio 326v), which continues from dscn 3303 fol 325jpg upper (scribal 325v). -->tanutveṣu</rdg>
+  <app loc="44,53">
+    <lem wit="#A #K" subtype="suffix">tanutreṣu</lem>
+    <rdg wit="#H"><!-- The scribal foliation of the images on dscn 3303 fol 325.jpg and dscn3304 fol 326.jpg are not in sequence. So I have transcribed here from dscn 3304 fol 326.jpg upper (scribal folio 326v), which continues from dscn 3303 fol 325jpg upper (scribal 325v). -->tanutveṣu</rdg>
   </app>
   <app loc="53,76">
     <lem wit="#K #H">vidyād abhyaṅgavad bhiṣak</lem>
@@ -7558,12 +7571,9 @@ Can't find file for NE-Bikaner_RORI_5157.
   </desc>
 </interp>
 <listApp>
-  <app loc="43,65">
-    <rdgGrp type="lemma" select="#K #H">
-      <lem>granthijanmottamāṅge ca</lem>
-      <rdg type="minor" wit="#K #H"><caesura/> granthijanmottamāṅge ca</rdg>
-    </rdgGrp>
-    <rdg wit="#A"><caesura/> granthijanmottamāṅgeṣu</rdg>
+  <app loc="50,65">
+    <lem wit="#K #H" subtype="suffix">janmottamāṅge ca</lem>
+    <rdg wit="#A">janmottamāṅgeṣu</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.57" source="alignments/SS.5.1.57.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7595,13 +7605,12 @@ Can't find file for NE-Bikaner_RORI_5157.
     <lem wit="#K #H">kṛṣṇamṛttikā</lem>
     <rdg wit="#A">kṛṣṇamṛttikāḥ</rdg>
   </app>
-  <app loc="38,77">
+  <app loc="38,42">
     <rdgGrp type="lemma" select="#K #H">
-      <lem>ṛkṣapittaghṛtaśyāmāpālindītaṇḍulīyakaiḥ</lem>
-      <rdg type="minor" wit="#K"><caesura/> ṛkṣapi<unclear extent="1" reason="torn" unit="char">tta</unclear>ghṛ<lb n="4"/>taśyāmāpālindītaṇḍulīyakaiḥ</rdg>
-      <rdg type="minor" wit="#H"><caesura/> ṛkṣapittaghṛta<lb n="2"/>śyāmāpālindītaṇḍulīyakaiḥ</rdg>
+      <lem subtype="prefix">ṛkṣa</lem>
+      <rdg type="minor" wit="#K #H"><caesura/> ṛkṣa</rdg>
     </rdgGrp>
-    <rdg wit="#A"><caesura/> ṛṣyapittaghṛtaśyāmāpālindītaṇḍulīyakaiḥ</rdg>
+    <rdg wit="#A"><caesura/> ṛṣya</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.58" source="alignments/SS.5.1.58.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7621,16 +7630,16 @@ Can't find file for NE-Bikaner_RORI_5157.
   </desc>
 </interp>
 <listApp>
-  <app loc="39,53">
+  <app loc="45,51">
     <rdgGrp type="lemma" select="#K #H">
-      <lem>mūṣikakarṇyā vā</lem>
-      <rdg type="minor" wit="#H">mūṣikakarṇṇyā vā</rdg>
+      <lem subtype="suffix">karṇyā</lem>
+      <rdg type="minor" wit="#H">karṇṇyā</rdg>
     </rdgGrp>
-    <rdg wit="#A">mūṣikaparṇyā vā</rdg>
+    <rdg wit="#A">parṇyā</rdg>
   </app>
-  <app loc="58,73">
-    <lem wit="#K #H">vāgārasaṃjñitaḥ</lem>
-    <rdg wit="#A">vā 'gārasaṃbhavaḥ</rdg>
+  <app loc="64,73">
+    <lem wit="#K #H" subtype="suffix">saṃjñitaḥ</lem>
+    <rdg wit="#A">saṃbhavaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.5.1.59" source="alignments/SS.5.1.59.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7681,12 +7690,9 @@ Can't find file for NE-Bikaner_RORI_5157.
     <lem wit="#K #H">mukhaśyāvaṃ</lem>
     <rdg wit="#A">mukhaṃ śyāvaṃ</rdg>
   </app>
-  <app loc="44,67">
-    <rdgGrp type="lemma" select="#A #K">
-      <lem>padminīkaṇṭakaprakhyaiḥ</lem>
-      <rdg type="minor" wit="#A #K"><caesura/> padminīkaṇṭakaprakhyaiḥ</rdg>
-    </rdgGrp>
-    <rdg wit="#H"><caesura/> padminīkaṇṭhakaprakhyaiḥ</rdg>
+  <app loc="51,58">
+    <lem wit="#A #K" subtype="infix">kaṇṭaka</lem>
+    <rdg wit="#H">kaṇṭhaka</rdg>
   </app>
   <app loc="67,76">
     <lem wit="#A #K">kaṇṭakaiś</lem>
@@ -7718,12 +7724,9 @@ Can't find file for NE-Bikaner_RORI_5157.
     <lem wit="#K #H">madhukā</lem>
     <rdg wit="#A">madhukaṃ</rdg>
   </app>
-  <app loc="64,75">
-    <lem wit="#A">bandhujīvaḥ</lem>
-    <rdgGrp select="#K #H">
-      <rdg type="main">vandhujīva</rdg>
-      <rdg type="minor" wit="#H">va<cb/>ndhujīva</rdg>
-    </rdgGrp>
+  <app loc="70,75">
+    <lem wit="#A" subtype="suffix">jīvaḥ</lem>
+    <rdg wit="#K #H">jīva</rdg>
   </app>
   <app loc="75,85">
     <lem wit="#K #H">punarṇṇavā</lem>
